@@ -13,3 +13,4 @@ cache/
 
 # Mac
 .DS_Store
+outputs/
