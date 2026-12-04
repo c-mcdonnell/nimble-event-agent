@@ -1,0 +1,143 @@
+{
+  "query": {
+    "description": "The search query to execute. Can be natural language questions or keywords.",
+    "title": "Query",
+    "type": "string"
+  },
+  "max_results": {
+    "default": 10,
+    "description": "Maximum number of search results to return (1-100).\n\n        Actual count may be less depending on available results.\n        Default is 10, which balances thoroughness with response time.\n        - Use 3-5 for quick lookups or simple questions\n        - Use 10-20 for standard research tasks\n        - Use 50+ for comprehensive research or when you need diverse sources\n        ",
+    "maximum": 100,
+    "minimum": 1,
+    "title": "Max Results",
+    "type": "integer"
+  },
+  "search_depth": {
+    "default": "lite",
+    "description": "Search depth level controlling content retrieval.\n\n        **Available levels:**\n        - \"lite\": Returns only metadata (title, description, URL, position).\n          Default option, ideal for quick lookups or getting links.\n        - \"fast\": Returns rich content at low latency. Best balance of\n          depth and speed for production workloads.\n          **Note: \"fast\" is a premium feature available on Enterprise plans.**\n        - \"deep\": Fetches and extracts full page content from each result.\n          Takes longer (5-15 seconds) but returns complete article text.\n          Ideal for in-depth research, analysis, and detailed answers.\n          **When using \"deep\", set max_results to 5 or less** to avoid\n          excessively long requests and too much data for the context window.\n\n        **Use \"deep\" for:**\n        - Research tasks requiring detailed information\n        - Analysis or comparison of multiple sources\n        - Questions needing full context\n        - Content summarization or extraction tasks\n        - Always pair with max_results=5 or fewer\n\n        **Use \"lite\" for:**\n        - Quick fact checks or simple questions\n        - Getting a list of relevant URLs\n        - Finding recent news or updates\n        - When you plan to extract specific URLs later\n        ",
+    "title": "Search Depth",
+    "type": "string"
+  },
+  "include_answer": {
+    "default": false,
+    "description": "Request an LLM-generated answer summary.\n\n        When enabled, the API uses an LLM to generate a direct answer to\n        your query based on the search results. This is useful for getting\n        quick, synthesized answers without processing results yourself.\n\n        Available with all search_depth levels.\n        ",
+    "title": "Include Answer",
+    "type": "boolean"
+  },
+  "focus": {
+    "default": "general",
+    "description": "Search focus mode.\n\n        Available focus modes:\n        - \"general\": Standard web search (default, SERP-based)\n        - \"news\": Real-time news search (SERP-based)\n        - \"location\": Location-based search (SERP-based)\n        - \"shopping\": E-commerce and product search (WSA-based, AI-powered)\n        - \"geo\": Generative engine optimization (WSA-based, AI-powered)\n        - \"social\": Social media content search (WSA-based, AI-powered)\n        ",
+    "title": "Focus",
+    "type": "string"
+  },
+  "time_range": {
+    "anyOf": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Filter by recency with predefined periods.\n\n        Options:\n        - \"hour\": Content from the last hour\n        - \"day\": Content from the last 24 hours\n        - \"week\": Content from the last 7 days\n        - \"month\": Content from the last 30 days\n        - \"year\": Content from the last year\n\n        This is an alternative to start_date/end_date for quick recency filtering.\n        Example: time_range=\"week\" for latest content from past week.\n        ",
+    "title": "Time Range"
+  },
+  "include_domains": {
+    "anyOf": [
+      {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Whitelist of domains to include in search results.\n\n        Only results from these domains will be returned. Useful for:\n        - Searching within specific trusted sources\n        - Academic research (e.g., [\"edu\", \"scholar.google.com\"])\n        - Documentation searches (e.g., [\"docs.python.org\"])\n\n        Example: [\"wikipedia.org\", \"britannica.com\"]\n        ",
+    "title": "Include Domains"
+  },
+  "exclude_domains": {
+    "anyOf": [
+      {
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Blacklist of domains to exclude from search results.\n\n        Results from these domains will be filtered out. Useful for:\n        - Removing low-quality or unreliable sources\n        - Avoiding paywalled content\n        - Filtering out specific sites\n\n        Example: [\"pinterest.com\", \"facebook.com\"]\n        ",
+    "title": "Exclude Domains"
+  },
+  "start_date": {
+    "anyOf": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Filter to only include content published after this date.\n\n        Format: YYYY-MM-DD or YYYY\n        Examples: \"2024-01-01\", \"2023\"\n\n        Useful for finding recent information or time-sensitive content.\n        ",
+    "title": "Start Date"
+  },
+  "end_date": {
+    "anyOf": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Filter to only include content published before this date.\n\n        Format: YYYY-MM-DD or YYYY\n        Examples: \"2024-12-31\", \"2023\"\n\n        Useful for historical research or specific time periods.\n        ",
+    "title": "End Date"
+  },
+  "locale": {
+    "anyOf": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Locale for search results (e.g., 'en', 'fr', 'es').\n\n        Controls the language and regional settings for the search.\n        If not specified, defaults to 'en'.\n        ",
+    "title": "Locale"
+  },
+  "country": {
+    "anyOf": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Country code for search results (e.g., 'US', 'UK', 'FR').\n\n        Controls the regional focus of search results.\n        If not specified, defaults to 'US'.\n        ",
+    "title": "Country"
+  },
+  "output_format": {
+    "anyOf": [
+      {
+        "type": "string"
+      },
+      {
+        "type": "null"
+      }
+    ],
+    "default": null,
+    "description": "Content output format.\n\n        Available formats:\n        - \"plain_text\": Plain text without formatting\n        - \"markdown\": Markdown-formatted content with structure (default)\n        - \"simplified_html\": Clean HTML without scripts/styles\n\n        If not specified, defaults to 'markdown'.\n        ",
+    "title": "Output Format"
+  }
+}

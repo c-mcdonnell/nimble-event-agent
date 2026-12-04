@@ -1,0 +1,15 @@
+# Secrets: never commit your real keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local cache (SQLite)
+*.db
+cache/
+
+# Mac
+.DS_Store
