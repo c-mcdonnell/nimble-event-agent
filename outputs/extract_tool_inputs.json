@@ -1,7 +1,0 @@
-{
-  "url": {
-    "description": "The URL to extract markdown content from.\n\n        Accepts any publicly accessible URL. The tool fetches the page,\n        renders JavaScript if needed, and returns the content as markdown.\n\n        Use after nimble_search to get full content from a result URL.\n        ",
-    "title": "Url",
-    "type": "string"
-  }
-}
