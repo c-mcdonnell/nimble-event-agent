@@ -48,7 +48,7 @@ def parse_with_retry(text, url, tries=3):
 
 
 # Start small: only the first row
-for i, row in enumerate(rows[:1], start=1):
+for i, row in enumerate(rows, start=1):
     name = row["event_name"].strip()
     url = row["url"].strip()
     print(f"[{i}] {name}")
