@@ -17,7 +17,7 @@ class Event(BaseModel):
     # Basics
     name: str
     event_type: Literal["conference", "meetup", "hackathon"]
-    start_date: date
+    start_date: date | None = None
     location: str
     still_happening: bool
 
