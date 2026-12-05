@@ -7,8 +7,16 @@ Why Extract and not search snippets: sponsor logo grids, CFP pages and
 dates often only exist on the fully rendered page.
 
 YOU WRITE THIS (Phase 2).
+
 """
+from dotenv import load_dotenv
+from langchain_nimble import NimbleExtractTool
+
+load_dotenv()
+extract = NimbleExtractTool()
 
 
 def extract_page(url: str) -> str:
-    raise NotImplementedError("Phase 2: write the Nimble Extract call here")
+
+    page = extract.invoke({"url": url})
+    return page
