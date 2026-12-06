@@ -14,6 +14,53 @@ from datetime import date, timedelta
 
 MIN_LEAD_TIME = timedelta(days=14)
 
+GREATER_LA = [
+    # counties, plus cities and areas that show up in event locations
+    "los angeles",
+    "orange county",
+    "ventura",
+    "manhattan beach",
+    "hawthorne",
+    "santa monica",
+    "culver city",
+    "venice",
+    "pasadena",
+    "irvine",
+    "hollywood",
+    "burbank",
+    "long beach",
+    "el segundo",
+    "playa vista",
+    "anaheim",
+    "costa mesa",
+    "newport beach",
+    "santa ana",
+    "west hollywood",
+]
+
+
+def is_in_scope(event) -> bool:
+
+    # check location exists
+    if not event.location:
+        return False
+
+    location = event.location.lower()
+    # no location -> can't confirm it's in Greater LA
+    if not location:
+        return False
+
+    # location mentions "online" or "virtual" -> out of scope
+    if "online" in location or "virtual" in location:
+        return False
+
+    # location contains any GREATER_LA place -> in scope
+    for place in GREATER_LA:
+        if place in location:
+            return True
+    # otherwise -> out of scope
+    return False
+
 
 def is_actionable(event, today: date) -> bool:
     # canceled -> not actionable
@@ -32,17 +79,40 @@ def is_actionable(event, today: date) -> bool:
     return bool(event.seeking_callout)
 
 
+def is_outreach_lead(event, today: date) -> bool:
+    # already a confirmed opening -> not a lead (it's in the top tier instead)
+    if is_actionable(event,today):
+        return False
+    # cancelled -> False
+    if not event.still_happening:
+        return False
+    # no date -> False (can't confirm there's time)
+    if not event.start_date:
+        return False
+    # less than 14 days away (or already past) -> False
+    if event.start_date - today < MIN_LEAD_TIME:
+        return False
+    # out of scope -> False (use your is_in_scope)
+    if not is_in_scope(event):
+        return False
+    # not a meetup or hackathon -> False
+    if event.event_type not in ["hackathon", "meetup"]:
+        return False
+      # otherwise -> True
+    return True
+
+
 def score_event(event, today: date) -> int:
     # start at 0
     score = 0
     # speaking slot/sponsorship - highest DevRel opportunity
     if event.cfp_open or event.sponsorship_available:
-      score +=2
+        score += 2
     # other companies are already investing; worth attending
     if len(event.current_sponsors) > 0:
-      score += 1
+        score += 1
     # enough lead time to prepare
     if event.start_date is not None and event.start_date - today >= MIN_LEAD_TIME:
-      score +=1
+        score += 1
     # return the total
     return score
