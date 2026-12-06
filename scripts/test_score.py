@@ -12,14 +12,14 @@ TODAY = date(2026, 12, 5)  # fixed, so results don't change day to day
 
 def make_event(**changes):
     """A basic upcoming event; pass changes to test one thing at a time."""
-    fields = dict(
-        name="Test event",
-        event_type="meetup",
-        location="Los Angeles",
-        still_happening=True,
-        source_url="https://example.com",
-        evidence_quote="test",
-    )
+    fields = {
+    "name": "Test event",
+    "event_type": "meetup",
+    "location": "Los Angeles",
+    "still_happening": True,
+    "source_url": "https://example.com",
+    "evidence_quote": "test",
+    }
     fields.update(changes)
     return Event(**fields)
 
