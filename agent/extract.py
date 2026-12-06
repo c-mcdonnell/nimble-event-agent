@@ -17,6 +17,7 @@ extract = NimbleExtractTool()
 
 
 def extract_page(url: str) -> str:
-
-    page = extract.invoke({"url": url})
-    return page
+    result = extract.invoke({"url": url})
+    if result.startswith("Nimble API extract failed"):
+        raise RuntimeError(result)
+    return result

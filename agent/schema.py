@@ -40,6 +40,11 @@ class Event(BaseModel):
     source_date: date | None = None       # None = undated, scored lower
 
 
+class EventList(BaseModel):
+    # A listing page can hold many events (or none)
+    events: list[Event]
+
+
 class ScoredEvent(BaseModel):
     event: Event
     actionable: bool

@@ -77,4 +77,4 @@ def discover_events(city: str, topic: str) -> list[str]:
         priority_urls.append(url)
       else:
         other_urls.append(url)
-    return priority_urls + other_urls
+    return sorted(priority_urls) + sorted(other_urls)
