@@ -2,6 +2,7 @@
 # 1. Imports: json, load_dotenv, NimbleSearchTool
 import json
 import os
+
 from dotenv import load_dotenv
 from langchain_nimble import NimbleSearchTool
 
