@@ -26,11 +26,23 @@ def is_actionable(event, today: date) -> bool:
     if event.cfp_deadline is not None:
         return event.cfp_deadline - today >= MIN_LEAD_TIME
     # cfp or sponsorship available and event is far enough in the future -> actionable; otherwise not
-    if event.cfp_open or event.sponsorship_available and event.start_date is not None:
-            return event.start_date - today >= MIN_LEAD_TIME
+    if (event.cfp_open or event.sponsorship_available) and event.start_date is not None:
+        return event.start_date - today >= MIN_LEAD_TIME
     # event looking for sponsors -> actionable
     return bool(event.seeking_callout)
 
 
-def score_event(event, today: date):
-    raise NotImplementedError("Phase 2: write the scorecard here")
+def score_event(event, today: date) -> int:
+    # start at 0
+    score = 0
+    # speaking slot/sponsorship - highest DevRel opportunity
+    if event.cfp_open or event.sponsorship_available:
+      score +=2
+    # other companies are already investing; worth attending
+    if len(event.current_sponsors) > 0:
+      score += 1
+    # enough lead time to prepare
+    if event.start_date is not None and event.start_date - today >= MIN_LEAD_TIME:
+      score +=1
+    # return the total
+    return score

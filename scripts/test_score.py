@@ -40,3 +40,17 @@ for label, event, expected in tests:
     result = is_actionable(event, TODAY)
     status = "PASS" if result == expected else "FAIL"
     print(f"{status}  {label}: got {result}, expected {expected}")
+
+from agent.score import score_event  # noqa: E402   (put this with the other imports)
+
+score_tests = [
+    ("nothing special", make_event(), 0),
+    ("everything", make_event(cfp_open=True, current_sponsors=["Pinecone"], start_date=date(2027, 3, 1)), 4),
+    ("sponsors only", make_event(current_sponsors=["Tavily"]), 1),
+    ("CFP open, event too soon", make_event(cfp_open=True, start_date=date(2026, 12, 10)), 2)
+]
+
+for label, event, expected in score_tests:
+    result = score_event(event, TODAY)
+    status = "PASS" if result == expected else "FAIL"
+    print(f"{status}  score: {label}: got {result}, expected {expected}")
