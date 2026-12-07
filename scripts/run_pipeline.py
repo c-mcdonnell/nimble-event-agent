@@ -2,19 +2,23 @@
 
   1. Discover candidate URLs (Nimble Search)
   2. Extract each page (Nimble Extract, cached) and parse every event on it
-  3. Drop duplicates, split actionable / not actionable, rank by score
-  4. Print a ranked table and save everything to outputs/pipeline/results.json
+  3. Drop duplicates and sort into tiers using the rules in agent/score.py:
+       confirmed openings  in scope + actionable, ranked by score
+       outreach leads      is_outreach_lead, soonest first
+       not actionable      counted by reason (out of scope, past, too soon, no opening)
+  4. Print both tables and save them to outputs/pipeline/results.json
 
 Run from the project folder:
     python scripts/run_pipeline.py
     python scripts/run_pipeline.py "San Francisco" "AI agents"
-    python scripts/run_pipeline.py --cached   # reuse outputs/pipeline/urls.json, skip Discover
+    python scripts/run_pipeline.py --cached   # offline: cached URLs, pages and events only
 
 Caches (all under outputs/pipeline/, keyed by a hash of the URL):
     raw/<hash>.json     extracted page text (skips Nimble Extract)
     parsed/<hash>.json  events parsed from that page (skips the LLM)
     urls.json           the discovered URL list (used by --cached)
-With --cached and warm caches, a rerun makes no Nimble or LLM calls.
+With --cached the run makes no Nimble or LLM calls: pages with no cached
+events are skipped and listed as not cached.
 Delete parsed/ after changing the parse prompt or the Event schema.
 """
 import argparse
@@ -33,7 +37,13 @@ from agent.discover import discover_events
 from agent.extract import extract_page
 from agent.parse import parse_events
 from agent.schema import Event
-from agent.score import is_actionable, score_event
+from agent.score import (
+    MIN_LEAD_TIME,
+    is_actionable,
+    is_in_scope,
+    is_outreach_lead,
+    score_event,
+)
 
 MAX_URLS = 15
 RAW_DIR = "outputs/pipeline/raw"
@@ -76,8 +86,15 @@ def get_page(url):
     return page
 
 
-def get_events(url):
-    """Return (events, used_api) for a page, reusing cached parsed events if we have them."""
+class NotCached(Exception):
+    """Raised in --cached mode for a page whose events were never cached."""
+
+
+def get_events(url, offline=False):
+    """Return (events, used_api) for a page, reusing cached parsed events if we have them.
+
+    With offline=True, never call Nimble or the LLM: raise NotCached instead.
+    """
     parsed_path = f"{PARSED_DIR}/{url_key(url)}.json"
 
     if os.path.exists(parsed_path):
@@ -85,6 +102,9 @@ def get_events(url):
         with open(parsed_path) as f:
             data = json.load(f)
         return [Event.model_validate(e) for e in data["events"]], False
+
+    if offline:
+        raise NotCached(url)
 
     page = get_page(url)
     found = parse_with_retry(page, url)
@@ -110,6 +130,36 @@ def load_urls(city, topic):
     return saved["urls"]
 
 
+def not_actionable_reason(event, today):
+    """Why an event is in neither tier. Checked in order; the first match wins."""
+    if not is_in_scope(event):
+        return "out of scope"
+    if event.start_date is not None and event.start_date < today:
+        return "past"
+    if event.start_date is not None and event.start_date - today < MIN_LEAD_TIME:
+        return "too soon"
+    # Everything else: undated, canceled, or no CFP/sponsorship/callout we can act on
+    return "no opening"
+
+
+REASONS = ["out of scope", "past", "too soon", "no opening"]
+
+
+def print_table(events, today, with_score=False):
+    header = f"{'Score':<6}" if with_score else ""
+    print(f"{header}{'Name':<40}{'Date':<12}{'Type':<11}{'Location':<25}URL")
+    for e in events:
+        score = f"{score_event(e, today):<6}" if with_score else ""
+        print(
+            f"{score}"
+            f"{e.name[:38]:<40}"
+            f"{str(e.start_date or '?'):<12}"
+            f"{e.event_type:<11}"
+            f"{e.location[:23]:<25}"
+            f"{e.source_url}"
+        )
+
+
 def main(city="Los Angeles", topic="AI", cached=False):
     os.makedirs(RAW_DIR, exist_ok=True)
     os.makedirs(PARSED_DIR, exist_ok=True)
@@ -129,13 +179,18 @@ def main(city="Los Angeles", topic="AI", cached=False):
     # 2. Extract + parse each page (a listing page can return several events)
     events = []
     failed = []
+    not_cached = []
     for i, url in enumerate(urls, start=1):
         print(f"[{i}/{len(urls)}] {url}")
         used_api = True
         try:
-            found, used_api = get_events(url)
+            found, used_api = get_events(url, offline=cached)
             print(f"    found {len(found)} event(s)")
             events.extend(found)
+        except NotCached:
+            used_api = False
+            print("    not cached, skipping (--cached makes no API calls)")
+            not_cached.append(url)
         except Exception as e:
             # One bad page shouldn't stop the whole run
             print(f"    FAILED: {e}")
@@ -151,28 +206,31 @@ def main(city="Los Angeles", topic="AI", cached=False):
         unique.setdefault(key, event)
     events = list(unique.values())
 
-    # 4. Split into actionable / not actionable
-    actionable = [e for e in events if is_actionable(e, today)]
-    not_actionable = [e for e in events if not is_actionable(e, today)]
+    # 4. Sort into tiers using the rules in agent/score.py
+    confirmed = [e for e in events if is_in_scope(e) and is_actionable(e, today)]
+    leads = [e for e in events if is_outreach_lead(e, today)]
+    tiered = {id(e) for e in confirmed + leads}
+    not_actionable = [e for e in events if id(e) not in tiered]
 
-    # 5. Rank the actionable events, highest score first
-    ranked = sorted(actionable, key=lambda e: score_event(e, today), reverse=True)
+    # 5. Rank: confirmed by score (highest first), leads by date (soonest first)
+    confirmed.sort(key=lambda e: score_event(e, today), reverse=True)
+    leads.sort(key=lambda e: e.start_date)  # is_outreach_lead requires a start_date
 
-    # 6. Print the ranked table
-    print(f"\n{len(ranked)} actionable event(s):\n")
-    print(f"{'Score':<6}{'Name':<40}{'Date':<12}{'Type':<11}{'Location':<25}URL")
-    for e in ranked:
-        print(
-            f"{score_event(e, today):<6}"
-            f"{e.name[:38]:<40}"
-            f"{str(e.start_date or '?'):<12}"
-            f"{e.event_type:<11}"
-            f"{e.location[:23]:<25}"
-            f"{e.source_url}"
-        )
-    print(f"\n{len(not_actionable)} event(s) not actionable")
+    # 6. Print both tables, then the not-actionable counts
+    print(f"\n{len(confirmed)} confirmed opening(s):\n")
+    print_table(confirmed, today, with_score=True)
+    print(f"\n{len(leads)} outreach lead(s):\n")
+    print_table(leads, today)
+
+    reasons = {id(e): not_actionable_reason(e, today) for e in not_actionable}
+    print(f"\n{len(not_actionable)} event(s) not actionable:")
+    for reason in REASONS:
+        count = sum(1 for r in reasons.values() if r == reason)
+        print(f"  {reason:<14}{count}")
     if failed:
         print(f"{len(failed)} page(s) failed")
+    if not_cached:
+        print(f"{len(not_cached)} page(s) skipped, not cached")
 
     # 7. Save everything
     results = {
@@ -180,11 +238,15 @@ def main(city="Los Angeles", topic="AI", cached=False):
         "topic": topic,
         "run_date": str(today),
         "urls": urls,
-        "actionable": [
-            {"score": score_event(e, today), **e.model_dump(mode="json")} for e in ranked
+        "confirmed_openings": [
+            {"score": score_event(e, today), **e.model_dump(mode="json")} for e in confirmed
         ],
-        "not_actionable": [e.model_dump(mode="json") for e in not_actionable],
+        "outreach_leads": [e.model_dump(mode="json") for e in leads],
+        "not_actionable": [
+            {"reason": reasons[id(e)], **e.model_dump(mode="json")} for e in not_actionable
+        ],
         "failed": failed,
+        "not_cached": not_cached,
     }
     with open(RESULTS_PATH, "w") as f:
         json.dump(results, f, indent=2)
@@ -198,7 +260,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--cached",
         action="store_true",
-        help=f"load the URL list from {URLS_PATH} instead of running Discover",
+        help=f"offline: load URLs from {URLS_PATH} and use only cached events (no API calls)",
     )
     args = parser.parse_args()
     main(args.city, args.topic, cached=args.cached)
