@@ -45,7 +45,7 @@ from agent.score import (
     score_event,
 )
 
-MAX_URLS = 15
+MAX_URLS = 25
 RAW_DIR = "outputs/pipeline/raw"
 PARSED_DIR = "outputs/pipeline/parsed"
 URLS_PATH = "outputs/pipeline/urls.json"
@@ -165,7 +165,7 @@ def main(city="Los Angeles", topic="AI", cached=False):
     os.makedirs(PARSED_DIR, exist_ok=True)
     today = date.today()
 
-    # 1. Discover candidate URLs; priority domains are already first, keep the top 15
+    # 1. Discover candidate URLs; priority domains are already first, keep the top 25
     if cached:
         urls = load_urls(city, topic)
         print(f"Loaded {len(urls)} URLs from {URLS_PATH}\n")
