@@ -1,12 +1,8 @@
 """Stage 1: Discover (Nimble Search).
 
-Input:  a city + topic, e.g. ("Los Angeles", "AI agents")
-Output: a list of candidate event URLs to look at more closely
-
-YOU WRITE THIS (Phase 2). Steps:
-  1. Build a handful of search queries (meetups, hackathons, conferences, CFPs)
-  2. Call Nimble Search for each one
-  3. Keep the URLs that look like event pages; drop duplicates
+Builds searches from a city + topic, collects result URLs, drops blocked
+domains, and returns them ordered: event platforms first, general pages next,
+aggregators last. Domain lists are tuned on Los Angeles + AI.
 """
 
 # Imports
@@ -22,26 +18,45 @@ BLOCKED = [
     "reddit.com",
     "facebook.com",
     "linkedin.com",
+    "conferencealert.com",
+    "conferencenext.com",
 ]
 
 PRIORITY = [
     "meetup.com",
     "luma.com",
+    "lu.ma",
+    "eventbrite.com"
 ]
 
- # Filter: drop any URL containing a BLOCKED domain
-def is_blocked(url: str) -> bool:
-  for domain in BLOCKED:
-    if domain in url:
-      return True
-  return False
+LOW_PRIORITY = ["aievents.now", "agentconfs.com", "dev.events", "allevents.in"]
 
-  #determine priority
+
+# Filter: drop any URL containing a BLOCKED domain
+def is_blocked(url: str) -> bool:
+    for domain in BLOCKED:
+        if domain in url:
+            return True
+    return False
+
+    # determine priority
+
+
 def is_priority(url: str) -> bool:
-  for domain in PRIORITY:
-    if domain in url:
-      return True
-  return False
+    for domain in PRIORITY:
+        if domain in url:
+            return True
+    return False
+
+    # determine low priority
+
+
+def is_low_priority(url: str) -> bool:
+    for domain in LOW_PRIORITY:
+        if domain in url:
+            return True
+    return False
+
 
 def discover_events(city: str, topic: str) -> list[str]:
 
@@ -51,30 +66,32 @@ def discover_events(city: str, topic: str) -> list[str]:
         f"{topic} hackathon {city}",
         f"{topic} conference {city}",
         f"{topic} cfp {city}",
+        f"{topic} call for speakers {city}",
+        f"{topic} summit {city}",
     ]
     urls = set()
-    
+
     # Loop through the queries, searching each
     for query in queries:
-      
-      results = search.invoke({
-        "query": query,
-        "search_depth": "lite",
-        "max_results": 10
-      })
+        results = search.invoke(
+            {"query": query, "search_depth": "lite", "max_results": 10}
+        )
 
-    # filter out blocked domains
-      for result in results["results"]:
-        url = result["url"]
-        if not is_blocked(url):
-          urls.add(url)
+        # filter out blocked domains
+        for result in results["results"]:
+            url = result["url"]
+            if not is_blocked(url):
+                urls.add(url)
 
-    #determine priority URLs & return prioritized list of URLs
+    # determine priority URLs & return prioritized list of URLs
     priority_urls = []
     other_urls = []
+    low_priority_urls = []
     for url in urls:
-      if is_priority(url):
-        priority_urls.append(url)
-      else:
-        other_urls.append(url)
-    return sorted(priority_urls) + sorted(other_urls)
+        if is_priority(url):
+            priority_urls.append(url)
+        elif is_low_priority(url):
+            low_priority_urls.append(url)
+        else:
+            other_urls.append(url)
+    return sorted(priority_urls) + sorted(other_urls) + sorted(low_priority_urls)
