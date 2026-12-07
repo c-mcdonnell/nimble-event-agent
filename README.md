@@ -1,35 +1,127 @@
 # LA DevRel Event Intelligence Agent
 
-An agent that finds developer events in Los Angeles, extracts their sponsors and CFP status from the live web with [Nimble](https://nimbleway.com), verifies each one with a dated source, and ranks where a dev-tool company can still act.
+Finds AI developer events in Greater Los Angeles from the live web and sorts them for a DevRel team. **Confirmed openings** have an explicit CFP, sponsorship offer or "looking for speakers" callout, at least 14 days out. **Outreach leads** are upcoming meetups and hackathons, at least 14 days out, with no explicit call: worth contacting the organizer. It uses [Nimble](https://nimbleway.com) to search and read the event pages, an LLM to pull facts from them, and plain Python rules to decide what's actionable.
 
-> Work in progress. Full README in Phase 4.
+## Architecture
+
+```
+Discover ──▶ Extract ──▶ Parse ──▶ Score
+```
+
+| Stage | What it does | File |
+| --- | --- | --- |
+| **Discover** | **Nimble Search** runs six queries (meetup, hackathon, conference, CFP, call for speakers, summit), drops blocked domains, puts event platforms first and aggregators last, keeps the top 25 URLs | `agent/discover.py` |
+| **Extract** | **Nimble Extract** fetches each page fully rendered, so dates, CFP text and sponsor lists that snippets leave out are there to read | `agent/extract.py` |
+| **Parse** | The LLM fills a Pydantic `Event` schema with facts **from the page only**, leaving a field null when the page doesn't state it, plus a word-for-word evidence quote. It makes no judgments: it's told not to decide whether dates have passed. One page can produce many events | `agent/parse.py`, `agent/schema.py` |
+| **Score** | **Code** decides: in scope (Greater LA, not online), actionable, outreach lead, and a 0–4 score | `agent/score.py` |
+
+**The LLM extracts facts; code makes the judgments.** That keeps date math reliable and makes every decision testable (23 unit tests) and explainable. The model can't "interpret" the rules.
 
 ## Setup
 
 ```bash
+git clone https://github.com/c-mcdonnell/nimble-event-agent.git && cd nimble-event-agent
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # then add your own keys to .env
+cp .env.example .env
 ```
 
-## Check your keys work
+Fill in `.env`:
+
+| Key | Needed for |
+| --- | --- |
+| `NIMBLE_API_KEY` | Search and Extract |
+| `GOOGLE_API_KEY` | Gemini (default LLM) |
+| `ANTHROPIC_API_KEY` | Optional: only if you set `LLM_PROVIDER=claude` |
+
+Check the keys work:
 
 ```bash
-python scripts/hello_llm.py
 python scripts/hello_nimble.py
+python scripts/hello_llm.py
 ```
+
+## How to run
+
+```bash
+python scripts/run_pipeline.py                       # full run, Los Angeles + AI (about 30 min on Gemini's free tier)
+python scripts/run_pipeline.py "Los Angeles" "AI agents"   # city + topic (domain and scope lists are LA-tuned; adjust for chosen city)
+python scripts/run_pipeline.py --cached              # instant offline replay: no Nimble or LLM calls
+python scripts/test_score.py                         # 23 tests for the scoring rules
+```
+
+The pipeline prints both tiers, counts the rest by reason, and saves everything to `outputs/pipeline/results.json`.
+
+To rerun the evaluation: `python scripts/baseline.py` then `python scripts/score_baseline.py`.
+
+`baseline.py` uses the answer-key events as input: it fetches each snippet and page (Nimble) and saves what the model extracted (Gemini). `score_baseline.py` compares those saved results to the answer key, with no API calls.
+Rerun `baseline.py` only if the prompt, schema, model or list of events changes; after fixing answer-key values or scoring rules, rerun `score_baseline.py` alone.
+
+## Results
+
+### Baseline: search snippet vs. extracted page
+
+`answer_key/answer_key.csv` holds 14 hand-verified events. For each one, the same prompt and model parsed (a) the top search snippet and (b) the page fetched with Nimble Extract. Only the input differs. Then 5 fields (start date, location, CFP open, sponsorship available, sponsors) were compared to the key. The table covers the 10 real events (50 comparisons); the 4 off-topic noise rows are left out.
+
+| Source | Correct | Missed | Wrong | Start dates right |
+| --- | --- | --- | --- | --- |
+| Search snippet | 24% | 74% | 2% | 2 / 10 |
+| **Nimble Extract** | **74%** | 26% | **0%** | **9 / 10** |
+
+Snippets mostly don't contain the event details being scored (date, location, CFP status, sponsorship, sponsors). With Extract the model found three times as many, and every value it gave matched the key. When it didn't know something, it left the field empty instead of guessing. On the 10 real events, Extract found three times as many details as snippets (37 vs. 12 of 50), and every value it gave matched the answer key. When the page didn't state something, the model left the field empty instead of guessing.
+
+### Pipeline output
+
+Los Angeles + AI, replayed with `--cached` on 2026-12-06 from a demo dataset that combines two full runs (URL caps of 15 and 25), so `urls.json` lists 34 URLs; 3 were never parsed. Tiers depend on today's date, so counts shift from day to day.
+
+| Tier | Count |
+| --- | --- |
+| Confirmed openings | 2 (Agentic AI Summit, 2027 Law and AI Summit; both score 4) |
+| Outreach leads | 5 (e.g. Physical AI Workshop and Meetup, IrvineHacks 2027) |
+| Not actionable | 340: 228 out of scope, 46 past, 20 too soon (< 14 days), 46 no opening |
+
+Most of the "out of scope" events come from aggregator listings that cover many cities.
+
+## Design decisions
+
+- **Two tiers.** A *confirmed opening* is in Greater LA and either has a CFP deadline at least 14 days out, has an open CFP or sponsorship with the event at least 14 days out, or has an explicit "looking for speakers/sponsors" callout. Very few events pass that bar. Small meetups and hackathons often take speakers and sponsors without saying so on the page, so in-scope ones at least 14 days out become *outreach leads* instead of being dropped. Only meetups and hackathons can be leads: conferences run formal CFPs, so if no open CFP shows on the page, it's usually closed; community events find speakers and sponsors informally.
+- **Rules in code, not the prompt.** `is_in_scope`, `is_actionable`, `is_outreach_lead` and `score_event` are plain functions with unit tests. The prompt only asks for facts, and Pydantic rejects output that doesn't fit the schema (e.g. an event with no source URL or evidence quote).
+- **Tuned to LA + AI for V1.** The Greater LA place list, the blocked, priority and low-priority domains, and the search queries were all tuned on this one city and topic. Other cities run but will be filtered as out of scope until the place list is generalized.
+- **Caching.** Extracted pages (`outputs/pipeline/raw/`) and parsed events (`outputs/pipeline/parsed/`) are cached per URL, so reruns skip Nimble and the LLM for pages already seen. Pages are cached before parsing, so a parse failure doesn't waste the Extract call. `--cached` also reuses the saved URL list, so a replay makes no API calls at all. Delete `parsed/` after changing the prompt or schema.
+- **Model-agnostic.** `agent/llm.py` is the only place a model is named. Set `LLM_PROVIDER=claude` in `.env` to switch from Gemini to Claude.
+
+## Limitations and next steps
+
+**Known limitations**
+
+- **Audience fit isn't checked.** A law conference (2027 Law and AI Summit) made the top tier.
+- **Event type is sometimes mislabeled** by the model. This matters because only meetups and hackathons can become outreach leads.
+- **Scope and source lists are tuned to LA + AI** for V1.
+- **Listing pages often lack CFP details**, so events found only on a listing tend to land in "no opening" or outreach leads.
+- `app.py` (Streamlit) and `agent/cache.py` (SQLite) are placeholders. Caching is currently the JSON files above.
+
+**Next steps**
+
+- **Verify.** `agent/verify.py` is a stub. The plan is an agentic follow-up on event pages: when a page lacks a CFP date or sponsor info, search and extract again (bounded retries) to fill the gap.
+- **Audience-fit rule** in `score.py`, so off-target events like the law summit drop out of the top tier.
+- **Learn low-value sources automatically**, instead of hand-maintaining the blocked and low-priority domain lists, based on which sources keep producing out-of-scope or past events.
 
 ## Project layout
 
-| Path | What it does |
+| Path | What it is |
 | --- | --- |
-| `agent/discover.py` | Stage 1: Nimble Search finds candidate events |
-| `agent/extract.py` | Stage 2: Nimble Extract pulls rendered event pages |
-| `agent/verify.py` | Stage 3: agentic re-check of dates, CFPs and sponsors |
-| `agent/score.py` | Stage 4: rules in code + scorecard |
-| `agent/schema.py` | Pydantic contract between stages |
-| `agent/llm.py` | The one place the model is chosen (Gemini or Claude) |
-| `agent/cache.py` | SQLite cache for Nimble results |
-| `answer_key/` | Hand-verified events used to evaluate the agent |
-| `app.py` | Streamlit demo |
+| `agent/` | Pipeline stages, schema, LLM selection |
+| `scripts/run_pipeline.py` | End-to-end run |
+| `scripts/test_score.py` | Scoring rule tests |
+| `scripts/baseline.py`, `scripts/score_baseline.py` | Snippet vs. Extract evaluation |
+| `answer_key/answer_key.csv` | Hand-checked events used for evaluation |
+| `answer_key/url_triage.csv` | Hand-labeled discovered URLs (listing, past, wrong city, noise...) |
+
+## Technologies
+
+- **Nimble**: Search and Extract, via `langchain-nimble`
+- **LangChain**: tool and model wrappers, structured output
+- **Gemini** (`gemini-2.5-flash`), swappable to **Claude** with one env var
+- **Pydantic**: the contract between stages
+- **Ruff**: linting
