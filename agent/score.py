@@ -4,7 +4,7 @@ Rules live HERE in code, not only in the prompt, so they can't be
 ignored or "interpreted" by the model.
 
 YOU WRITE THIS (Phase 2). Starting rules from the plan:
-        - Actionable = CFP or sponsorship deadline at least 14 days out,
+        - Actionable = CFP or sponsorship deadline at least 3 days out,
                 OR an explicit "looking for speakers/sponsors" callout
         - Not actionable but recurring -> watch list, not dropped
         - Undated or stale source -> lower evidence score
@@ -13,6 +13,7 @@ YOU WRITE THIS (Phase 2). Starting rules from the plan:
 from datetime import date, timedelta
 
 MIN_LEAD_TIME = timedelta(days=14)
+MIN_CFP_LEAD_TIME = timedelta(days=3)
 
 GREATER_LA = [
     # counties, plus cities and areas that show up in event locations
@@ -36,6 +37,15 @@ GREATER_LA = [
     "newport beach",
     "santa ana",
     "west hollywood",
+    "huntington beach", 
+    "beverly hills", 
+    "marina del rey", 
+    "glendale",
+    "whittier",
+    "torrance", 
+    "malibu", 
+    "inglewood", 
+    "fullerton",
 ]
 
 
@@ -71,7 +81,7 @@ def is_actionable(event, today: date) -> bool:
         return False
     # cfp deadline is far enough in the future -> actionable; otherwise, not
     if event.cfp_deadline is not None:
-        return event.cfp_deadline - today >= MIN_LEAD_TIME
+        return event.cfp_deadline - today >= MIN_CFP_LEAD_TIME
     # cfp or sponsorship available and event is far enough in the future -> actionable; otherwise not
     if (event.cfp_open or event.sponsorship_available) and event.start_date is not None:
         return event.start_date - today >= MIN_LEAD_TIME

@@ -1,6 +1,6 @@
 # LA DevRel Event Intelligence Agent
 
-Finds AI developer events in Greater Los Angeles from the live web and sorts them for a DevRel team. **Confirmed openings** have an explicit CFP, sponsorship offer or "looking for speakers" callout, at least 14 days out. **Outreach leads** are upcoming meetups and hackathons, at least 14 days out, with no explicit call: worth contacting the organizer. It uses [Nimble](https://nimbleway.com) to search and read the event pages, an LLM to pull facts from them, and plain Python rules to decide what's actionable.
+Finds AI developer events in Greater Los Angeles from the live web and sorts them for a DevRel team. **Confirmed openings** have an explicit CFP, sponsorship offer or "looking for speakers" callout, with time left to act: at least 3 days before a listed CFP deadline, otherwise at least 14 days before the event. **Outreach leads** are upcoming meetups and hackathons, at least 14 days out, with no explicit call: worth contacting the organizer. It uses [Nimble](https://nimbleway.com) to search and read the event pages, an LLM to pull facts from them, and plain Python rules to decide what's actionable.
 
 ## Architecture
 
@@ -81,15 +81,17 @@ Los Angeles + AI, replayed with `--cached` on 2026-12-08 from a demo dataset tha
 | --- | --- |
 | Confirmed openings | 2 (Agentic AI Summit, 2027 Law and AI Summit; both score 4) |
 | Outreach leads | 4 (e.g. Physical AI Workshop and Meetup, IrvineHacks 2027) |
-| Not actionable | 341: 228 out of scope, 49 past, 20 too soon (< 14 days), 44 no opening |
+| Not actionable | 341: 220 out of scope, 50 past, 21 too soon (< 14 days), 50 no opening |
 
 Most of the "out of scope" events come from aggregator listings that cover many cities.
 
 ## Design decisions
 
-- **Two tiers.** A *confirmed opening* is in Greater LA and either has a CFP deadline at least 14 days out, has an open CFP or sponsorship with the event at least 14 days out, or has an explicit "looking for speakers/sponsors" callout. Very few events pass that bar. Small meetups and hackathons often take speakers and sponsors without saying so on the page, so in-scope ones at least 14 days out become *outreach leads* instead of being dropped. Only meetups and hackathons can be leads: conferences run formal CFPs, so if no open CFP shows on the page, it's usually closed; community events find speakers and sponsors informally.
+- **Two lead times.** Writing a CFP proposal takes days, not weeks, so a listed CFP deadline needs 3+ days left (`MIN_CFP_LEAD_TIME`). Showing up or sponsoring needs real planning, so otherwise the event must be 14+ days out (`MIN_LEAD_TIME`).
+
+- **Two tiers.** A *confirmed opening* is in Greater LA and either has a CFP deadline at least 3 days out, has an open CFP or sponsorship with the event at least 14 days out, or has an explicit "looking for speakers/sponsors" callout. Very few events pass that bar. Small meetups and hackathons often take speakers and sponsors without saying so on the page, so in-scope ones at least 14 days out become *outreach leads* instead of being dropped. Only meetups and hackathons can be leads: conferences run formal CFPs, so if no open CFP shows on the page, it's usually closed; community events find speakers and sponsors informally.
 - **Rules in code, not the prompt.** `is_in_scope`, `is_actionable`, `is_outreach_lead` and `score_event` are plain functions with unit tests. The prompt only asks for facts, and Pydantic rejects output that doesn't fit the schema (e.g. an event with no source URL or evidence quote).
-- **Tuned to LA + AI for V1.** The Greater LA place list, the blocked, priority and low-priority domains, and the search queries were all tuned on this one city and topic. Other cities run but will be filtered as out of scope until the place list is generalized.
+- **Tuned to LA + AI for V1.** The Greater LA place list, the blocked, priority and low-priority domains, and the search queries were all tuned on this one city and topic. Other cities run but will be filtered as out of scope until the place list is generalized. The list matches place names in the location text, so it can miss places: Huntington Beach, Beverly Hills and Glendale were added after spot-checking. A V2 would geocode locations instead.
 - **Caching.** Extracted pages (`outputs/pipeline/raw/`) and parsed events (`outputs/pipeline/parsed/`) are cached per URL, so reruns skip Nimble and the LLM for pages already seen. Pages are cached before parsing, so a parse failure doesn't waste the Extract call. `--cached` also reuses the saved URL list, so a replay makes no API calls at all. Delete `parsed/` after changing the prompt or schema.
 - **Model-agnostic.** `agent/llm.py` is the only place a model is named. Set `LLM_PROVIDER=claude` in `.env` to switch from Gemini to Claude.
 
