@@ -62,14 +62,16 @@ Rerun `baseline.py` only if the prompt, schema, model or list of events changes;
 
 ### Baseline: search snippet vs. extracted page
 
-`answer_key/answer_key.csv` holds 14 hand-verified events. For each one, the same prompt and model parsed (a) the top search snippet and (b) the page fetched with Nimble Extract. Only the input differs. Then 5 fields (start date, location, CFP open, sponsorship available, sponsors) were compared to the key. The table covers the 10 real events (50 comparisons); the 4 off-topic noise rows are left out.
+`answer_key/answer_key.csv` holds 14 events. For each one, the same prompt and model parsed (a) the top search snippet from Nimble Search and (b) the page fetched with Nimble Extract. Only the input differs. Then 5 fields (start date, location, CFP open, sponsorship available, sponsors) were compared to the key.
+
+The table covers the 10 in-scope Greater LA events, whose answer-key values I verified by hand on each event's own page (50 comparisons per row). The other 4 rows (AILA World Congress, Split the Difference, Immigration Impact Awards, UCalgary & WeCloudData) are out-of-scope traps that the scope rule filters out; their answer-key values weren't verified, so they're left out of the table. `score_baseline.py` prints all 14; including the traps, the totals are snippet 24 correct / 42 missed / 4 wrong and Extract 48 / 16 / 6.
 
 | Source | Correct | Missed | Wrong | Start dates right |
 | --- | --- | --- | --- | --- |
 | Search snippet | 24% | 74% | 2% | 2 / 10 |
 | **Nimble Extract** | **74%** | 26% | **0%** | **9 / 10** |
 
-Snippets mostly don't contain the event details being scored (date, location, CFP status, sponsorship, sponsors). With Extract the model found three times as many, and every value it gave matched the key. When it didn't know something, it left the field empty instead of guessing. On the 10 real events, Extract found three times as many details as snippets (37 vs. 12 of 50), and every value it gave matched the answer key. When the page didn't state something, the model left the field empty instead of guessing.
+Snippets mostly don't contain the event details being scored. On the 10 in-scope events, Extract found three times as many as snippets (37 vs. 12 of 50), and every value it gave matched the answer key. When the page didn't state something, the model left the field empty instead of guessing.
 
 ### Pipeline output
 
