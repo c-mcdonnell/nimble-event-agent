@@ -75,13 +75,13 @@ Snippets mostly don't contain the event details being scored. On the 10 in-scope
 
 ### Pipeline output
 
-Los Angeles + AI, replayed with `--cached` on 2026-12-06 from a demo dataset that combines two full runs (URL caps of 15 and 25), so `urls.json` lists 34 URLs; 3 were never parsed. Tiers depend on today's date, so counts shift from day to day.
+Los Angeles + AI, replayed with `--cached` on 2026-12-08 from a demo dataset that combines two full runs (URL caps of 15 and 25), so `urls.json` lists 34 URLs; 3 were never parsed. Tiers depend on today's date, so counts shift from day to day.
 
 | Tier | Count |
 | --- | --- |
 | Confirmed openings | 2 (Agentic AI Summit, 2027 Law and AI Summit; both score 4) |
-| Outreach leads | 5 (e.g. Physical AI Workshop and Meetup, IrvineHacks 2027) |
-| Not actionable | 340: 228 out of scope, 46 past, 20 too soon (< 14 days), 46 no opening |
+| Outreach leads | 4 (e.g. Physical AI Workshop and Meetup, IrvineHacks 2027) |
+| Not actionable | 341: 228 out of scope, 49 past, 20 too soon (< 14 days), 44 no opening |
 
 Most of the "out of scope" events come from aggregator listings that cover many cities.
 
