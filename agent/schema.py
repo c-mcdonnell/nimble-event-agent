@@ -43,10 +43,3 @@ class Event(BaseModel):
 class EventList(BaseModel):
     # A listing page can hold many events (or none)
     events: list[Event]
-
-
-class ScoredEvent(BaseModel):
-    event: Event
-    actionable: bool
-    score: float
-    rationale: str

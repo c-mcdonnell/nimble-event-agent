@@ -1,16 +1,11 @@
-"""Stage 3: Verify (Nimble Search + Extract). The one agentic stage.
+"""Planned (V2): Verify. Not used yet.
 
-Input:  a draft Event
-Output: a verified Event (or None if the evidence doesn't hold up)
-
-The LLM decides: is the evidence good enough? If not (e.g. no CFP date
-on the page), it searches again for the missing piece.
-MAX_RETRIES stops it looping forever (and running up a bill).
-
-YOU WRITE THIS (Phase 2).
+Re-check each draft event live (Nimble Search + Extract) before it is shown,
+so changes like a cancellation or a moved date are caught. MAX_RETRIES caps
+how many extra searches it can make for one event.
 """
 MAX_RETRIES = 2
 
 
 def verify_event(event):
-    raise NotImplementedError("Phase 2: write the verify loop here")
+    raise NotImplementedError("Verify is planned for V2 and not built yet")
