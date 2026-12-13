@@ -46,8 +46,6 @@ def parse_with_retry(text, url, tries=3):
             print(f"    got a 503, retrying in 10s ({attempt}/{tries})...")
             time.sleep(10)
 
-
-# Start small: only the first row
 for i, row in enumerate(rows, start=1):
     name = row["event_name"].strip()
     url = row["url"].strip()

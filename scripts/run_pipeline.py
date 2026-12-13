@@ -12,6 +12,7 @@ Run from the project folder:
     python scripts/run_pipeline.py
     python scripts/run_pipeline.py "San Francisco" "AI agents"
     python scripts/run_pipeline.py --cached   # offline: cached URLs, pages and events only
+    python scripts/run_pipeline.py --cached --verify   # then re-check the final events live
 
 Caches (all under outputs/pipeline/, keyed by a hash of the URL):
     raw/<hash>.json     extracted page text (skips Nimble Extract)
@@ -37,6 +38,7 @@ from agent.discover import discover_events
 from agent.extract import extract_page
 from agent.parse import parse_events
 from agent.schema import Event
+from agent.verify import verify_event
 from agent.score import (
     MIN_LEAD_TIME,
     is_actionable,
@@ -50,6 +52,7 @@ RAW_DIR = "outputs/pipeline/raw"
 PARSED_DIR = "outputs/pipeline/parsed"
 URLS_PATH = "outputs/pipeline/urls.json"
 RESULTS_PATH = "outputs/pipeline/results.json"
+VERIFY_PATH = "outputs/pipeline/verify.json"
 
 
 def parse_with_retry(text, url, tries=3):
@@ -160,7 +163,7 @@ def print_table(events, today, with_score=False):
         )
 
 
-def main(city="Los Angeles", topic="AI", cached=False):
+def main(city="Los Angeles", topic="AI", cached=False, verify=False):
     os.makedirs(RAW_DIR, exist_ok=True)
     os.makedirs(PARSED_DIR, exist_ok=True)
     today = date.today()
@@ -252,6 +255,34 @@ def main(city="Los Angeles", topic="AI", cached=False):
         json.dump(results, f, indent=2)
     print(f"Saved {RESULTS_PATH}")
 
+    # 8. Optional: re-check the final events live (makes Nimble + LLM calls, even with --cached)
+    if verify:
+        run_verify(confirmed + leads)
+
+
+def run_verify(final):
+    """Verify each final event live and save what the model decided."""
+    print(f"\nVerifying {len(final)} event(s) live...")
+    checks = []
+    for i, event in enumerate(final, start=1):
+        print(f"[{i}/{len(final)}] {event.name}")
+        try:
+            check, steps = verify_event(event)
+        except Exception as e:
+            # One failed check shouldn't stop the rest
+            print(f"    FAILED: {e}")
+            checks.append({"name": event.name, "status": "failed", "error": str(e)})
+            continue
+        for step in steps:
+            print(f"    {step}")
+        print(f"    -> {check.status.upper()}: {check.note}")
+        checks.append({"name": event.name, "steps": steps, **check.model_dump(mode="json")})
+        if i < len(final):
+            time.sleep(5)
+    with open(VERIFY_PATH, "w") as f:
+        json.dump(checks, f, indent=2)
+    print(f"Saved {VERIFY_PATH}")
+
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Run the event pipeline for one city + topic.")
@@ -262,5 +293,10 @@ if __name__ == "__main__":
         action="store_true",
         help=f"offline: load URLs from {URLS_PATH} and use only cached events (no API calls)",
     )
+    parser.add_argument(
+        "--verify",
+        action="store_true",
+        help="after tiering, re-check each final event live (Nimble Extract + Search, LLM)",
+    )
     args = parser.parse_args()
-    main(args.city, args.topic, cached=args.cached)
+    main(args.city, args.topic, cached=args.cached, verify=args.verify)
