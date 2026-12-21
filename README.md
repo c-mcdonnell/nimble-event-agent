@@ -52,7 +52,7 @@ python scripts/run_pipeline.py --cached              # instant offline replay: n
 python scripts/run_pipeline.py --cached --verify     # replay, then re-check the final events live (Nimble + LLM calls, about 1–3 min)
 python scripts/test_score.py                         # 23 tests for the scoring rules
 ```
-Cached pages, parsed events and baseline outputs are committed, so --cached and score_baseline.py reproduce these results on a fresh clone.
+Parsed events, the URL list and baseline outputs are committed, so --cached and score_baseline.py reproduce these results on a fresh clone. Raw page text isn't committed; a full run fetches it again.
 
 The pipeline prints both tiers, counts the rest by reason, and saves everything to `outputs/pipeline/results.json`.
 

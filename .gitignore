@@ -7,10 +7,13 @@ __pycache__/
 .venv/
 venv/
 
-# Local cache (SQLite)
+# Local databases and old cache folders
 *.db
 cache/
 
 # Mac
 .DS_Store
+
+# Run outputs: ignored by default. Parsed events, urls.json, verify.json
+# and baseline results are committed on purpose (git add -f); raw pages are not.
 outputs/
