@@ -1,0 +1,69 @@
+{
+  "url": "https://www.meetup.com/aittg-la/",
+  "events": [
+    {
+      "name": "AI Webinar (Diagrid and AWS) - Durable Execution for Agents",
+      "event_type": "meetup",
+      "start_date": "2026-12-09",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "GenAI",
+        "LLMs",
+        "Agentic AI"
+      ],
+      "expected_size": null,
+      "cfp_open": true,
+      "cfp_deadline": null,
+      "sponsorship_available": true,
+      "seeking_callout": "If you\u2019d like to speak at our meetups, co-host your events, or inquire about partnership opportunities, please feel free to reach out to us.",
+      "current_sponsors": [
+        "Diagrid",
+        "AWS"
+      ],
+      "source_url": "https://www.meetup.com/aittg-la/events/317425357/?eventOrigin=group_upcoming_events",
+      "evidence_quote": "If you\u2019d like to speak at our meetups, co-host your events, or inquire about partnership opportunities, please feel free to reach out to us.",
+      "source_date": null
+    },
+    {
+      "name": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
+      "event_type": "meetup",
+      "start_date": "2026-12-04",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Google"
+      ],
+      "source_url": "https://www.meetup.com/aittg-la/events/317413118/?eventOrigin=group_past_events",
+      "evidence_quote": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
+      "source_date": null
+    },
+    {
+      "name": "[Virtual] Google Agents in Production for Enterprises with Oracle",
+      "event_type": "meetup",
+      "start_date": "2026-12-01",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Google",
+        "Oracle"
+      ],
+      "source_url": "https://www.meetup.com/aittg-la/events/317498243/?eventOrigin=group_past_events",
+      "evidence_quote": "[Virtual] Google Agents in Production for Enterprises with Oracle",
+      "source_date": null
+    }
+  ]
+}

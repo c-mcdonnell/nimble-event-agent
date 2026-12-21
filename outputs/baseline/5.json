@@ -1,0 +1,60 @@
+{
+  "event_name": "Generative AI Summit Los Angeles",
+  "url": "https://world.aiacceleratorinstitute.com/location/losangeles",
+  "snippet": "Generative AI Summit | Los Angeles\nJoin Generative AI Summit Los Angeles alongside hundreds of pioneering engineers, developers &amp; executives that are facilitating the latest tech revolution.",
+  "snippet_event": {
+    "name": "Generative AI Summit | Los Angeles",
+    "event_type": "conference",
+    "start_date": null,
+    "location": "Los Angeles",
+    "still_happening": true,
+    "topic_tags": [
+      "Generative AI"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://world.aiacceleratorinstitute.com/location/losangeles",
+    "evidence_quote": "Join Generative AI Summit Los Angeles alongside hundreds of pioneering engineers, developers & executives that are facilitating the latest tech revolution.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "Generative AI Summit",
+    "event_type": "conference",
+    "start_date": "2027-08-25",
+    "location": "Los Angeles",
+    "still_happening": true,
+    "topic_tags": [
+      "Generative AI",
+      "Agentic AI",
+      "Engineering"
+    ],
+    "expected_size": 300,
+    "cfp_open": true,
+    "cfp_deadline": null,
+    "sponsorship_available": true,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "IBM",
+      "Google",
+      "Growth Acceleration Partners",
+      "Sole Consulting",
+      "Factory AI",
+      "JoeBot",
+      "DailyAI",
+      "Acara",
+      "Apix-Drive",
+      "Pangea",
+      "BigPanda",
+      "Checkmarx",
+      "Barndoor AI",
+      "Innodata"
+    ],
+    "source_url": "https://world.aiacceleratorinstitute.com/location/losangeles",
+    "evidence_quote": "Secure your pass for August 2027 today.",
+    "source_date": null
+  }
+}

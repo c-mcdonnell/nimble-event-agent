@@ -1,0 +1,47 @@
+{
+  "url": "https://agenticaialliance.com/location/agenticailosangeles",
+  "events": [
+    {
+      "name": "Agentic AI Summit",
+      "event_type": "conference",
+      "start_date": "2027-08-25",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Agentic AI",
+        "Generative AI"
+      ],
+      "expected_size": 300,
+      "cfp_open": true,
+      "cfp_deadline": null,
+      "sponsorship_available": true,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "IBM"
+      ],
+      "source_url": "https://agenticaialliance.com/location/agenticailosangeles",
+      "evidence_quote": "Secure your pass for August 2027 today.",
+      "source_date": null
+    },
+    {
+      "name": "Generative AI Summit",
+      "event_type": "conference",
+      "start_date": "2027-08-25",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "Generative AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://agenticaialliance.com/location/losangeles",
+      "evidence_quote": "Aug 25, 2027 Generative AI Summit Los Angeles",
+      "source_date": null
+    }
+  ]
+}

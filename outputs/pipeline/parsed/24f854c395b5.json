@@ -1,0 +1,27 @@
+{
+  "url": "https://aws.amazon.com/events/summits/los-angeles/",
+  "events": [
+    {
+      "name": "AWS Summit Los Angeles",
+      "event_type": "conference",
+      "start_date": "2026-06-10",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "cloud",
+        "AI",
+        "serverless computing",
+        "agentic AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://aws.amazon.com/events/summits/los-angeles/",
+      "evidence_quote": "June 10, 2026",
+      "source_date": "2026-06-10"
+    }
+  ]
+}

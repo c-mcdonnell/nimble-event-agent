@@ -1,0 +1,30 @@
+{
+  "url": "https://luma.com/fnooyffj",
+  "events": [
+    {
+      "name": "Los Angeles Hub (UCLA) - 7th Hack-Nation Global AI Hackathon",
+      "event_type": "hackathon",
+      "start_date": "2026-10-03",
+      "location": "Los Angeles, CA",
+      "still_happening": true,
+      "topic_tags": [
+        "AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Stripe",
+        "Bruin Ventures",
+        "MIT Club of Northern California",
+        "MIT Club of Germany",
+        "Hack-Nation"
+      ],
+      "source_url": "https://luma.com/fnooyffj",
+      "evidence_quote": "Secure your spot at the UCLA Hub for the 7th Global AI Hackathon, October 3\u20134, 2026\u2014a weekend for ambitious builders who want to meet exceptional peers, tackle some of the world\u2019s most pressing challenges, and turn bold ideas into real ventures.",
+      "source_date": null
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "url": "https://dev.events/meetups/NA/US/LA/Los_Angeles/ai",
+  "events": [
+    {
+      "name": "The Principal Dev \u2013 Masterclass for Tech Leads",
+      "event_type": "conference",
+      "start_date": "2027-05-20",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://principal.dev/",
+      "evidence_quote": "Best conference May 20-21 27",
+      "source_date": null
+    },
+    {
+      "name": "Clean Architecture Masterclass",
+      "event_type": "conference",
+      "start_date": "2026-12-10",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://clean.re/",
+      "evidence_quote": "Best conference Dec 10-11 26",
+      "source_date": null
+    },
+    {
+      "name": "How to Let Long-tail Guide Your 3D Annotation",
+      "event_type": "meetup",
+      "start_date": "2026-12-08",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/how-to-let-long-tail-guide-your-3-d-annotation-jld27dxs",
+      "evidence_quote": "Dec 8 26",
+      "source_date": null
+    },
+    {
+      "name": "VENTURE PITCH ONLINE Vol.125 (Japan Tech & Startup Pitch)",
+      "event_type": "meetup",
+      "start_date": "2026-12-10",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/venture-pitch-online-vol-125-japan-tech-and-startup-pitch-qxpeyagd",
+      "evidence_quote": "Dec 10 26",
+      "source_date": null
+    },
+    {
+      "name": "Agents in Production 003: Keep them cheap and running",
+      "event_type": "meetup",
+      "start_date": "2026-12-10",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/agents-in-production-003-keep-them-cheap-and-running-5gx1bkre",
+      "evidence_quote": "Dec 10 26",
+      "source_date": null
+    },
+    {
+      "name": "AI, ML and Computer Vision Meetup",
+      "event_type": "meetup",
+      "start_date": "2026-12-10",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/ai-ml-and-computer-vision-meetup-q7cj1lp9",
+      "evidence_quote": "Dec 10 26",
+      "source_date": null
+    },
+    {
+      "name": "Grok Bot for Software Teams: Inside Our AI Delivery Team",
+      "event_type": "meetup",
+      "start_date": "2026-12-12",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/grok-bot-for-software-teams-inside-our-ai-delivery-team-w7amlfmq",
+      "evidence_quote": "Dec 12 26",
+      "source_date": null
+    },
+    {
+      "name": "AWS Notes + re:Invent re:Cap",
+      "event_type": "meetup",
+      "start_date": "2026-12-16",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/aws-notes-re-invent-re-cap-fkwep7bu",
+      "evidence_quote": "Dec 16 26",
+      "source_date": null
+    },
+    {
+      "name": "General Purpose Robots",
+      "event_type": "meetup",
+      "start_date": "2027-01-13",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/general-purpose-robots-xscyevqe",
+      "evidence_quote": "Jan 13 27",
+      "source_date": null
+    },
+    {
+      "name": "MCP/Agents/Skills Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-01-14",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/mcp-agents-skills-meetup-oenc9n0f",
+      "evidence_quote": "Jan 14 27",
+      "source_date": null
+    },
+    {
+      "name": "AI, ML and Computer Vision Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-01-21",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/ai-ml-and-computer-vision-meetup-r2k-d9av",
+      "evidence_quote": "Jan 21 27",
+      "source_date": null
+    },
+    {
+      "name": "Purpose-Built Robots",
+      "event_type": "meetup",
+      "start_date": "2027-01-27",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/purpose-built-robots-4hvz9ind",
+      "evidence_quote": "Jan 27 27",
+      "source_date": null
+    },
+    {
+      "name": "MCP/Agents/Skills Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-02-09",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/mcp-agents-skills-meetup-mkue72gl",
+      "evidence_quote": "Feb 9 27",
+      "source_date": null
+    },
+    {
+      "name": "Robot Brains and Models",
+      "event_type": "meetup",
+      "start_date": "2027-02-10",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/robot-brains-and-models-fwqzzqjp",
+      "evidence_quote": "Feb 10 27",
+      "source_date": null
+    },
+    {
+      "name": "Robotic Data Collection",
+      "event_type": "meetup",
+      "start_date": "2027-02-24",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/robotic-data-collection-39bv-up3",
+      "evidence_quote": "Feb 24 27",
+      "source_date": null
+    },
+    {
+      "name": "MCP/Agents/Skills Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-02-25",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/mcp-agents-skills-meetup-wd-qucq8",
+      "evidence_quote": "Feb 25 27",
+      "source_date": null
+    },
+    {
+      "name": "Robotic Data Quality and Evaluation",
+      "event_type": "meetup",
+      "start_date": "2027-03-10",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/robotic-data-quality-and-evaluation-ctxcqfi0",
+      "evidence_quote": "Mar 10 27",
+      "source_date": null
+    },
+    {
+      "name": "MCP/Agents/Skills Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-03-11",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/mcp-agents-skills-meetup-lmmw5hgy",
+      "evidence_quote": "Mar 11 27",
+      "source_date": null
+    },
+    {
+      "name": "Robotic Simulation, Infrastructure and Development Tools",
+      "event_type": "meetup",
+      "start_date": "2027-03-24",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/robotic-simulation-infrastructure-and-development-tools-x-zh39bg",
+      "evidence_quote": "Mar 24 27",
+      "source_date": null
+    },
+    {
+      "name": "Robotic Hardware and Sensors",
+      "event_type": "meetup",
+      "start_date": "2027-04-07",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/robotic-hardware-and-sensors-b7dho93d",
+      "evidence_quote": "Apr 7 27",
+      "source_date": null
+    },
+    {
+      "name": "Physical AI, ML and Computer Vision: Robotic Retrofitting",
+      "event_type": "meetup",
+      "start_date": "2027-04-21",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/physical-ai-ml-and-computer-vision-robotic-retrofitting-0f0uapwh",
+      "evidence_quote": "Apr 21 27",
+      "source_date": null
+    },
+    {
+      "name": "Physical AI, ML and Computer Vision Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-05-05",
+      "location": "Online",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/physical-ai-ml-and-computer-vision-meetup-2i4z2j4y",
+      "evidence_quote": "May 5 27",
+      "source_date": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "event_name": "Global Summit on Advances in Machine Learning & Explainable AI",
+  "url": "https://www.academicsworld.org/Conference/33836/GSAMLEDI/",
+  "snippet": "Global Summit on Advances in Machine Learning, Explainable AI ...\nCheck the important dates for the Global Summit on Advances in Machine Learning, Explainable AI & Decision Intelligence (GSAMLEDI), including paper submission deadline, early bird registration, registration deadline, and conference dates.",
+  "snippet_event": {
+    "name": "Global Summit on Advances in Machine Learning, Explainable AI & Decision Intelligence (GSAMLEDI)",
+    "event_type": "conference",
+    "start_date": null,
+    "location": "null",
+    "still_happening": true,
+    "topic_tags": [
+      "Machine Learning",
+      "Explainable AI",
+      "Decision Intelligence"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://www.academicsworld.org/Conference/33836/GSAMLEDI/",
+    "evidence_quote": "Check the important dates for the Global Summit on Advances in Machine Learning, Explainable AI & Decision Intelligence (GSAMLEDI), including paper submission deadline, early bird registration, registration deadline, and conference dates.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "Global Summit on Advances in Machine Learning, Explainable AI & Decision Intelligence (GSAMLEDI - 2027)",
+    "event_type": "conference",
+    "start_date": "2027-04-18",
+    "location": "Los Angeles, USA",
+    "still_happening": true,
+    "topic_tags": [
+      "Machine Learning",
+      "Explainable AI",
+      "Decision Intelligence"
+    ],
+    "expected_size": null,
+    "cfp_open": true,
+    "cfp_deadline": "2027-03-22",
+    "sponsorship_available": true,
+    "seeking_callout": "Universities, research institutions, professional associations, and businesses interested in supporting GSAMLEDI 2027 are invited to contact Academics World to discuss sponsorship or institutional collaboration.",
+    "current_sponsors": [],
+    "source_url": "https://www.academicsworld.org/Conference/33836/GSAMLEDI/",
+    "evidence_quote": "Taking place in Los Angeles, USA, on 18-19 April 2027, the conference provides an interdisciplinary setting for sharing original research, examining practical business challenges, and exchanging perspectives across Advances in Machine Learning, Explainable AI & Decision Intelligence.",
+    "source_date": null
+  }
+}

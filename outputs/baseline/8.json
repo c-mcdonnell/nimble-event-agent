@@ -1,0 +1,48 @@
+{
+  "event_name": "Claude Users Meetup (unofficial)",
+  "url": "https://luma.com/eyxoefky",
+  "snippet": "Claude Users Group Meetup (Unofficial) - Luma\nCome hang out with fellow Claude users! Whether you're using Claude Cowork, Claude Code, or anything else in the ecosystem, join us to talk through how we're putting Claude to work in our day-to-day lives.",
+  "snippet_event": {
+    "name": "Claude Users Group Meetup (Unofficial)",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "null",
+    "still_happening": true,
+    "topic_tags": [
+      "Claude",
+      "Claude Cowork",
+      "Claude Code"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://luma.com/eyxoefky",
+    "evidence_quote": "Come hang out with fellow Claude users!",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "Claude Users Group Meetup (Unofficial)",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "Pasadena, CA",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "Claude",
+      "Claude Cowork",
+      "Claude Code"
+    ],
+    "expected_size": 53,
+    "cfp_open": true,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": "We're also looking for a couple of folks who feel like presenting: a quick 10-20 minute talk or demo on what you're doing with Claude.",
+    "current_sponsors": [],
+    "source_url": "https://luma.com/eyxoefky",
+    "evidence_quote": "We're also looking for a couple of folks who feel like presenting: a quick 10-20 minute talk or demo on what you're doing with Claude.",
+    "source_date": null
+  }
+}

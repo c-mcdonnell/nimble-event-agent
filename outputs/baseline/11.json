@@ -1,0 +1,46 @@
+{
+  "event_name": "AILA World Congress",
+  "url": "https://www.aila2027.com/AILA-2027-World-Congress",
+  "snippet": "AILA 2027 World Congress\nThe AILA World Congress is the leading international event for researchers and practitioners in Applied Linguistics. Held every three years, this five-day conference features high-level presentations, discussions, and networking opportunities that explore the latest developments and key issues in the field.",
+  "snippet_event": {
+    "name": "AILA 2027 World Congress",
+    "event_type": "conference",
+    "start_date": null,
+    "location": "null",
+    "still_happening": true,
+    "topic_tags": [
+      "Applied Linguistics"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://www.aila2027.com/AILA-2027-World-Congress",
+    "evidence_quote": "Held every three years, this five-day conference features high-level presentations, discussions, and networking opportunities that explore the latest developments and key issues in the field.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "AILA 2027 World Congress",
+    "event_type": "conference",
+    "start_date": "2027-08-08",
+    "location": "Vancouver, Canada",
+    "still_happening": true,
+    "topic_tags": [
+      "Applied Linguistics"
+    ],
+    "expected_size": 1500,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "International Association of Applied Linguistics",
+      "Canadian Association of Applied Linguistics"
+    ],
+    "source_url": "https://www.aila2027.com/AILA-2027-World-Congress",
+    "evidence_quote": "Canada, together with its Canadian Association of Applied Linguistics (ACLA) affiliate, has the honour of hosting AILA 2027 in beautiful Vancouver, August 8-13, 2027.",
+    "source_date": "2026-12-04"
+  }
+}

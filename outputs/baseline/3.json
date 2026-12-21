@@ -1,0 +1,56 @@
+{
+  "event_name": "Los Angeles Physical AI Workshop and Meetup - January 27, 2027",
+  "url": "https://voxel51.com/events/los-angeles-physical-ai-workshop-and-meetup-january-27-2027",
+  "snippet": "Los Angeles Physical AI Workshop and Meetup - January 27, 2027\nThe evening opens with networking, food, and drinks, followed by a hands-on workshop on building physical AI applications with Voxel51, from curating robotics and sensor datasets to evaluating vision models on real-world data. We close meetup-style with lightning talks from local speakers working across AI, machine learning, and computer vision, then more time to connect.",
+  "snippet_event": {
+    "name": "Los Angeles Physical AI Workshop and Meetup",
+    "event_type": "meetup",
+    "start_date": "2027-01-27",
+    "location": "Los Angeles",
+    "still_happening": true,
+    "topic_tags": [
+      "Physical AI",
+      "robotics",
+      "sensor datasets",
+      "vision models",
+      "AI",
+      "machine learning",
+      "computer vision"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://voxel51.com/events/los-angeles-physical-ai-workshop-and-meetup-january-27-2027",
+    "evidence_quote": "Los Angeles Physical AI Workshop and Meetup - January 27, 2027",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "Los Angeles Physical AI Workshop and Meetup",
+    "event_type": "meetup",
+    "start_date": "2027-01-27",
+    "location": "Blankspaces Venice, 606 Venice Blvd, Venice, CA 90291",
+    "still_happening": true,
+    "topic_tags": [
+      "Physical AI",
+      "AI",
+      "machine learning",
+      "computer vision",
+      "robotics"
+    ],
+    "expected_size": null,
+    "cfp_open": true,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": "Want to speak at this event? Submit a talk idea.",
+    "current_sponsors": [
+      "AI LA",
+      "Voxel51"
+    ],
+    "source_url": "https://voxel51.com/events/los-angeles-physical-ai-workshop-and-meetup-january-27-2027",
+    "evidence_quote": "Join us at Blankspaces Venice in Los Angeles on January 27th for the Los Angeles Physical AI Workshop and Meetup, co-hosted by AI LA and Voxel51.",
+    "source_date": null
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "url": "https://aifilmsummit.com/",
+  "events": [
+    {
+      "name": "AI Film Summit Los Angeles 2026",
+      "event_type": "conference",
+      "start_date": "2026-10-24",
+      "location": "City Club Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI filmmaking",
+        "tools",
+        "workflows",
+        "funding",
+        "distribution",
+        "IP",
+        "monetization"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": true,
+      "seeking_callout": "Corporate sponsorship packages offer defined brand and event benefits.",
+      "current_sponsors": [
+        "Tyrannus Foundation",
+        "Tyrannus Angel Awards",
+        "AISCENIX",
+        "GCKN",
+        "Face Bank Global",
+        "Center for Ethical Intelligence",
+        "UChannel TV",
+        "Sisi Hollywood"
+      ],
+      "source_url": "https://aifilmsummit.com/",
+      "evidence_quote": "OCTOBER 24, 2026 \u00b7 1:00\u20137:00 PM \u00b7 CITY CLUB LOS ANGELES",
+      "source_date": "2026-10-24"
+    }
+  ]
+}

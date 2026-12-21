@@ -1,0 +1,52 @@
+{
+  "event_name": "LA agentic AI meetup.",
+  "url": "https://luma.com/tvwl28gz",
+  "snippet": "Agentic LA - Meetup\nWelcome to Agentic LA, a meetup group dedicated to exploring the world of AI Agents and their application to Retail, Advertising, Media, and Entertainment and to connect the talented and diverse community of Los Angeles creativity. Whether you are a novice or an expert in AI, this group is for anyone interested in the latest developments, trends, and applications in Agentic AI. Topics will ...",
+  "snippet_event": {
+    "name": "Agentic LA",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "Los Angeles",
+    "still_happening": true,
+    "topic_tags": [
+      "AI Agents",
+      "Retail",
+      "Advertising",
+      "Media",
+      "Entertainment",
+      "Agentic AI"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://luma.com/tvwl28gz",
+    "evidence_quote": "Welcome to Agentic LA, a meetup group dedicated to exploring the world of AI Agents and their application to Retail, Advertising, Media, and Entertainment and to connect the talented and diverse community of Los Angeles creativity.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "LA Agentic AI Meetup",
+    "event_type": "meetup",
+    "start_date": "2026-05-28",
+    "location": "Gulp Restaurant & Brew Co, 13020 Pacific Promenade #1, Los Angeles, CA 90094",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "agentic AI",
+      "RAG systems"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "Pinecone"
+    ],
+    "source_url": "https://luma.com/tvwl28gz",
+    "evidence_quote": "Join Pinecone for an agentic AI meetup in Los Angeles.",
+    "source_date": null
+  }
+}

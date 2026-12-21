@@ -1,0 +1,48 @@
+{
+  "event_name": "Vibe Code LA Meetup",
+  "url": "https://www.meetup.com/vibe-code-la/events/317167626/",
+  "snippet": "Vibe Code LA - Meetup\nWe're back, LA! \ud83c\udf77\ud83d\udcbb Join us for our Tenth Vibe Code LA meetup \u2014 this time at Total Wine in Culver City. We'll be building apps with AI, meeting other creative builders, and shipping fun, slightly chaotic, surprisingly impressive prototypes in just a couple of hours.",
+  "snippet_event": {
+    "name": "Vibe Code LA",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "Total Wine in Culver City",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "app building"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://www.meetup.com/vibe-code-la/events/317167626/",
+    "evidence_quote": "Join us for our Tenth Vibe Code LA meetup \u2014 this time at Total Wine in Culver City.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "Vibe Code LA Meetup Event",
+    "event_type": "meetup",
+    "start_date": "2026-12-07",
+    "location": "Total Wine, 11441 Jefferson Blvd, Culver City, CA",
+    "still_happening": true,
+    "topic_tags": [
+      "Artificial Intelligence",
+      "Artificial Intelligence Applications",
+      "Artificial Intelligence Programming",
+      "Artificial Intelligence Startups",
+      "Conversational AI"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://www.meetup.com/vibe-code-la/events/317167626/",
+    "evidence_quote": "Monday, Dec 7 \u00b7 6:00 PM to 8:00 PM PST",
+    "source_date": null
+  }
+}

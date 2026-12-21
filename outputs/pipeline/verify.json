@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Agentic AI Summit",
+    "steps": [
+      "refetched https://agenticaialliance.com/location/agenticailosangeles"
+    ],
+    "status": "confirmed",
+    "still_happening": true,
+    "start_date": "2027-08-25",
+    "note": "The page confirms the Agentic AI Summit in Los Angeles is scheduled for August 25, 2027.",
+    "evidence_quote": "August 25, 2027",
+    "search_query": null
+  },
+  {
+    "name": "2027 Law and AI Summit",
+    "steps": [
+      "refetched https://gould.usc.edu/academics/cle/law-and-ai-summit/"
+    ],
+    "status": "confirmed",
+    "still_happening": true,
+    "start_date": "2027-02-26",
+    "note": "The event page confirms the 2027 Law and AI Summit is scheduled for February 26, 2027, in Los Angeles.",
+    "evidence_quote": "February 26 | Los Angeles, California",
+    "search_query": null
+  },
+  {
+    "name": "AI International Advertising Festival Premiere (Hollywood)",
+    "steps": [
+      "refetched https://aievents.now/los-angeles/events/ai-international-advertising-festival-premiere-hollywood-2027-01-23"
+    ],
+    "status": "confirmed",
+    "still_happening": true,
+    "start_date": "2027-01-23",
+    "note": "The event page confirms the date of the AI International Advertising Festival Premiere as January 23, 2027.",
+    "evidence_quote": "The AI International festival series, which now runs monthly shows in Hollywood, lists the premiere of its AI International Advertising Festival for Saturday, January 23, 2027, at 2:00 PM.",
+    "search_query": null
+  },
+  {
+    "name": "Los Angeles Physical AI Workshop and Meetup",
+    "steps": [
+      "refetched https://dev.events/conferences/los-angeles-physical-ai-workshop-and-meetup-w7j07rk",
+      "searched: Los Angeles Physical AI Workshop and Meetup January 27 2027",
+      "read https://voxel51.com/events/los-angeles-physical-ai-workshop-and-meetup-january-27-2027"
+    ],
+    "status": "confirmed",
+    "still_happening": true,
+    "start_date": "2027-01-27",
+    "note": "The event page confirms the Los Angeles Physical AI Workshop and Meetup is scheduled for January 27, 2027, at Blankspaces Venice.",
+    "evidence_quote": "Join us at Blankspaces Venice in Los Angeles on January 27th for the Los Angeles Physical AI Workshop and Meetup, co-hosted by AI LA and Voxel51.",
+    "search_query": null
+  },
+  {
+    "name": "The Future of AI Infrastructure",
+    "steps": [
+      "refetched https://aievents.now/los-angeles/events/the-future-of-ai-infrastructure-2027-01-27"
+    ],
+    "status": "confirmed",
+    "still_happening": true,
+    "start_date": "2027-01-27",
+    "note": "The page confirms the event details for The Future of AI Infrastructure on January 27, 2027, in Los Angeles.",
+    "evidence_quote": "Wednesday, January 27, 2027",
+    "search_query": null
+  },
+  {
+    "name": "IrvineHacks 2027",
+    "steps": [
+      "refetched https://irvinehacks.com/"
+    ],
+    "status": "confirmed",
+    "still_happening": true,
+    "start_date": "2027-02-12",
+    "note": "The event website confirms that IrvineHacks 2027 will take place from February 12th to 14th.",
+    "evidence_quote": "This year, IrvineHacks will take place the weekend of February 12th to 14th.",
+    "search_query": null
+  }
+]

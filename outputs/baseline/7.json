@@ -1,0 +1,47 @@
+{
+  "event_name": "AI Cafe: Your AI Knows About the Security Holes in Your App. It Just Isn't Telling You.",
+  "url": "https://luma.com/AICafeDec10",
+  "snippet": "AI Cafe: Your AI Knows About the Security Holes in Your App. It Just ...\nAI Cafe: Your AI Knows About the Security Holes in Your App. It Just Isn't Telling You. Date Thursday, December 10, 8:45 AM Location Los Angeles, California Price See event page",
+  "snippet_event": {
+    "name": "AI Cafe: Your AI Knows About the Security Holes in Your App. It Just Isn't Telling You.",
+    "event_type": "meetup",
+    "start_date": "2026-12-10",
+    "location": "Los Angeles, California",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "Security"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://luma.com/AICafeDec10",
+    "evidence_quote": "Date Thursday, December 10, 8:45 AM",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "AI Cafe: Your AI Knows About the Security Holes in Your App. It Just Isn't Telling You.",
+    "event_type": "meetup",
+    "start_date": "2026-12-10",
+    "location": "The KINN, 150 Horizon Ave, Venice, CA 90291, USA",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "Security"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "Alive Water"
+    ],
+    "source_url": "https://luma.com/AICafeDec10",
+    "evidence_quote": "Agenda December 10th, 2026",
+    "source_date": null
+  }
+}

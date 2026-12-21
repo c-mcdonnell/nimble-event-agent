@@ -1,0 +1,50 @@
+{
+  "event_name": "AI Art and vibe coding",
+  "url": "https://www.meetup.com/ai-art-and-vibecoding/events/317432830/",
+  "snippet": "What is Vibe Coding? | IBM\nVibe Coding is a fresh take in coding where users express their intention using plain speech, and the AI transforms that thinking into executable code. The goal of Vibe Coding is to create an AI powered development environment where AI agents serve as coding assistants making suggestions in real time, automating tedious processes, and even producing standard codebase structures.",
+  "snippet_event": {
+    "name": "What is Vibe Coding? | IBM",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "null",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "coding"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "IBM"
+    ],
+    "source_url": "https://www.meetup.com/ai-art-and-vibecoding/events/317432830/",
+    "evidence_quote": "The goal of Vibe Coding is to create an AI powered development environment where AI agents serve as coding assistants making suggestions in real time, automating tedious processes, and even producing standard codebase structures.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "AI, Art & Vibecoding - StrangeNew.World @ 310 Coffee",
+    "event_type": "meetup",
+    "start_date": "2026-12-11",
+    "location": "310 Coffee, 11625 Washington Pl, Los Angeles, CA",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "Art",
+      "Vibecoding",
+      "Technology",
+      "Entrepreneurship"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": true,
+    "seeking_callout": "Also, if you would like to support us in a more direct way, please consider giving us a one-time donation, subscribing to one of our tiers, or sponsoring us.",
+    "current_sponsors": [],
+    "source_url": "https://www.meetup.com/ai-art-and-vibecoding/events/317432830/",
+    "evidence_quote": "Friday, Dec 11, 3:00 PM to Friday, Dec 11, 5:00 PM PST",
+    "source_date": null
+  }
+}

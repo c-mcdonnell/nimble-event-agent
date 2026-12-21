@@ -1,0 +1,75 @@
+{
+  "url": "https://www.meetup.com/ai-la-meetup/",
+  "events": [
+    {
+      "name": "GenAI Mixer w/ Qualcomm \u2013 March 2025",
+      "event_type": "meetup",
+      "start_date": "2025-03-01",
+      "location": "Venice Beach, Washington Blvd, Venice, CA, US",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Qualcomm"
+      ],
+      "source_url": "https://www.meetup.com/ai-la-meetup/events/306161428/?eventOrigin=group_past_events",
+      "evidence_quote": "GenAI Mixer w/ Qualcomm \u2013 March 2025",
+      "source_date": null
+    },
+    {
+      "name": "Building the Future: AI\u2019s Impact on Manufacturing",
+      "event_type": "meetup",
+      "start_date": "2025-02-27",
+      "location": "DTLA, Dtla, los angeles, CA, US",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.meetup.com/ai-la-meetup/events/306160750/?eventOrigin=group_past_events",
+      "evidence_quote": "Building the Future: AI\u2019s Impact on Manufacturing",
+      "source_date": null
+    },
+    {
+      "name": "Can AI Voices Be Trusted? Tackling Hallucination, Transparency & Accountability",
+      "event_type": "meetup",
+      "start_date": "2025-02-27",
+      "location": "DTLA Arts District, Arts District, Los Angeles, CA, US",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.meetup.com/ai-la-meetup/events/306160716/?eventOrigin=group_past_events",
+      "evidence_quote": "Can AI Voices Be Trusted? Tackling Hallucination, Transparency & Accountability",
+      "source_date": null
+    },
+    {
+      "name": "Aerospace Meetup \u2013 February 2025",
+      "event_type": "meetup",
+      "start_date": "2025-02-26",
+      "location": "Rock and Brews El Segundo, 139 Main Street, El Segundo, CA, US",
+      "still_happening": true,
+      "topic_tags": [],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.meetup.com/ai-la-meetup/events/305975314/?eventOrigin=group_past_events",
+      "evidence_quote": "Aerospace Meetup \u2013 February 2025",
+      "source_date": null
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "url": "https://gould.usc.edu/academics/cle/law-and-ai-summit/",
+  "events": [
+    {
+      "name": "2027 Law and AI Summit",
+      "event_type": "conference",
+      "start_date": "2027-02-26",
+      "location": "Los Angeles, California",
+      "still_happening": true,
+      "topic_tags": [
+        "Law",
+        "AI",
+        "Technology",
+        "Governance"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": true,
+      "seeking_callout": "Let us tailor your sponsorship to best serve your needs!",
+      "current_sponsors": [
+        "A&O Shearman",
+        "Akerman",
+        "Harvey",
+        "JAMS",
+        "Nixon Peabody",
+        "Dechert LLP",
+        "Greenberg Traurig, LLP",
+        "Manatt, Phelps & Phillips, LLP",
+        "O'Melveny & Myers LLP",
+        "Relativity",
+        "Steno",
+        "Watstein Terepka LLP",
+        "Association of Media and Entertainment Counsel (AMEC)",
+        "BHBA"
+      ],
+      "source_url": "https://gould.usc.edu/academics/cle/law-and-ai-summit/",
+      "evidence_quote": "February 26 | Los Angeles, California",
+      "source_date": null
+    }
+  ]
+}

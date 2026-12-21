@@ -1,0 +1,85 @@
+{
+  "url": "https://claudesocal.com/hackathons",
+  "events": [
+    {
+      "name": "Orange County Claude x Tavily Build Day",
+      "event_type": "hackathon",
+      "start_date": "2026-12-12",
+      "location": "Irvine",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Claude",
+        "Tavily"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Tavily"
+      ],
+      "source_url": "https://claudesocal.com/events/luma-u3xkzo4ydq9cczs",
+      "evidence_quote": "Next: Orange County | Claude Community x Tavily Build Day, Saturday, December 12, 2026, 9 AM\u20133 PM PT, Irvine (venue to be announced) \u2014 build-day guide",
+      "source_date": "2026-12-05"
+    },
+    {
+      "name": "IrvineHacks 2027",
+      "event_type": "hackathon",
+      "start_date": "2027-02-12",
+      "location": "UC Irvine",
+      "still_happening": true,
+      "topic_tags": [
+        "AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://irvinehacks.com/",
+      "evidence_quote": "IrvineHacks 2027 | Feb 12\u201314, 2027 | UC Irvine | Collegiate (students) | irvinehacks.com",
+      "source_date": "2026-11-30"
+    },
+    {
+      "name": "LA Hacks 2027",
+      "event_type": "hackathon",
+      "start_date": null,
+      "location": "UCLA area",
+      "still_happening": true,
+      "topic_tags": [
+        "AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://lahacks.com/",
+      "evidence_quote": "LA Hacks 2027 | Mid-April 2027 | UCLA area | Collegiate (students) | lahacks.com",
+      "source_date": "2026-11-30"
+    },
+    {
+      "name": "SB Hacks XIII",
+      "event_type": "hackathon",
+      "start_date": "2027-01-09",
+      "location": "UC Santa Barbara",
+      "still_happening": true,
+      "topic_tags": [
+        "AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.sbhacks.com/",
+      "evidence_quote": "SB Hacks XIII | Jan 9\u201310, 2027 | UC Santa Barbara | Collegiate (students) | www.sbhacks.com",
+      "source_date": "2026-11-30"
+    }
+  ]
+}

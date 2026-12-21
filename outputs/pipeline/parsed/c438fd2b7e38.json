@@ -1,0 +1,28 @@
+{
+  "url": "https://allai.events/event/los-angeles-ai-meetup-for-genai-llms-and-agents",
+  "events": [
+    {
+      "name": "[Los Angeles] AI Meetup for GenAI, LLMs and Agents",
+      "event_type": "meetup",
+      "start_date": "2026-10-28",
+      "location": "Los Angeles, United States",
+      "still_happening": true,
+      "topic_tags": [
+        "Generative ai",
+        "Machine learning",
+        "AI & Data"
+      ],
+      "expected_size": null,
+      "cfp_open": true,
+      "cfp_deadline": null,
+      "sponsorship_available": true,
+      "seeking_callout": "If you have a keen interest in speaking to our community, we invite you to submit topics for consideration: Submit Topics",
+      "current_sponsors": [
+        "USC Marshall School of Business, MS Business Analytics Program"
+      ],
+      "source_url": "https://allai.events/event/los-angeles-ai-meetup-for-genai-llms-and-agents",
+      "evidence_quote": "Welcome to the AI meetup in L.A. in partnership with USC Marshall School of Business, MS Business Analytics Program.",
+      "source_date": null
+    }
+  ]
+}

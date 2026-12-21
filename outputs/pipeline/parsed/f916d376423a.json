@@ -1,0 +1,43 @@
+{
+  "url": "https://ailaxsummit.com/",
+  "events": [
+    {
+      "name": "AI LAX Summit 2026",
+      "event_type": "conference",
+      "start_date": "2026-10-16",
+      "location": "Playa Vista, Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Agentic AI",
+        "Tech",
+        "Entertainment",
+        "Finance",
+        "Aerospace",
+        "Policy",
+        "Venture Capital"
+      ],
+      "expected_size": null,
+      "cfp_open": true,
+      "cfp_deadline": null,
+      "sponsorship_available": true,
+      "seeking_callout": "Questions about attending, speaking or sponsoring? We\u2019d love to hear from you.",
+      "current_sponsors": [
+        "Goodfin",
+        "BairesDev",
+        "Consulate General of Canada \u2013 Los Angeles",
+        "IV.AI",
+        "GovernLayer",
+        "AIRSHIP",
+        "Ten6 Ventures",
+        "CalqLogic",
+        "AI LA",
+        "Unicorner",
+        "Passbook"
+      ],
+      "source_url": "https://ailaxsummit.com/",
+      "evidence_quote": "Friday, October 16, 2026",
+      "source_date": "2026-10-16"
+    }
+  ]
+}

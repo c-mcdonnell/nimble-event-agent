@@ -1,0 +1,128 @@
+{
+  "url": "https://www.eventbrite.com/d/ca--los-angeles/la-cybersecurity-ai-cfp/",
+  "events": [
+    {
+      "name": "AI Outages in Healthcare & Revoking Agent Control",
+      "event_type": "conference",
+      "start_date": "2026-01-19",
+      "location": "Culver City \u00b7 Veterans Memorial Building - Rotunda Room",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Healthcare"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.eventbrite.com/e/ai-outages-in-healthcare-revoking-agent-control-tickets-2005543327079?aff=ebdssbdestsearch",
+      "evidence_quote": "Tue, Jan 19, 5:30 PM",
+      "source_date": null
+    },
+    {
+      "name": "Women in AI, Tech & Digital Innovation Networking LA",
+      "event_type": "meetup",
+      "start_date": "2026-12-14",
+      "location": "Los Angeles \u00b7 1228 Sunset Blvd",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Tech",
+        "Digital Innovation"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-la-tickets-2004430562771?aff=ebdssbdestsearch",
+      "evidence_quote": "Mon, Dec 14, 7:00 PM",
+      "source_date": null
+    },
+    {
+      "name": "The Vulnerability of Everything: Quantum, AI, and Trusted Infrastructure",
+      "event_type": "conference",
+      "start_date": "2026-12-17",
+      "location": "Los Angeles \u00b7 UCLA Samueli School of Engineering",
+      "still_happening": true,
+      "topic_tags": [
+        "Quantum",
+        "AI",
+        "Infrastructure"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.eventbrite.com/e/the-vulnerability-of-everything-quantum-ai-and-trusted-infrastructure-tickets-2004319725253?aff=ebdssbdestsearch",
+      "evidence_quote": "Thu, Dec 17, 2:00 PM",
+      "source_date": null
+    },
+    {
+      "name": "ISSA Los Angeles 2026 Holiday Gala",
+      "event_type": "conference",
+      "start_date": "2026-12-15",
+      "location": "Long Beach \u00b7 The Grand",
+      "still_happening": true,
+      "topic_tags": [
+        "Cybersecurity"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.eventbrite.com/e/issa-los-angeles-2026-holiday-gala-tickets-2004938660505?aff=ebdssbdestsearch",
+      "evidence_quote": "Tue, Dec 15, 6:00 PM",
+      "source_date": null
+    },
+    {
+      "name": "Using AI to Investigate Health Stories",
+      "event_type": "conference",
+      "start_date": "2026-01-23",
+      "location": "Los Angeles \u00b7 Cal State LA University Library",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Health"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.eventbrite.com/e/using-ai-to-investigate-health-stories-tickets-2006038358732?aff=ebdssbdestsearch",
+      "evidence_quote": "Sat, Jan 23, 10:00 AM",
+      "source_date": null
+    },
+    {
+      "name": "TECHSPO Los Angeles 2027 Technology Expo (AI ~ SaaS ~ AdTech ~ MarTech)",
+      "event_type": "conference",
+      "start_date": "2027-04-07",
+      "location": "Los Angeles \u00b7 Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "SaaS",
+        "AdTech",
+        "MarTech"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://www.eventbrite.com/e/techspo-los-angeles-2027-technology-expo-ai-saas-adtech-martech-tickets-1995177064308?aff=ebdssbdestsearch",
+      "evidence_quote": "Wed, Apr 7, 9:00 AM",
+      "source_date": null
+    }
+  ]
+}

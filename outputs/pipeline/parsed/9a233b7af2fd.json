@@ -1,0 +1,916 @@
+{
+  "url": "https://aievents.now/los-angeles",
+  "events": [
+    {
+      "name": "Reimagine Hollywood: AI Microseries Hackathon",
+      "event_type": "hackathon",
+      "start_date": "2026-12-05",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "filmmaking",
+        "hackathon"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "vfilm",
+        "Cinevision"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/reimagine-hollywood-ai-microseries-hackathon-2026-12-05",
+      "evidence_quote": "A one-day in-person AI filmmaking hackathon in Los Angeles where teams turn selected films from Cinevision's catalog into AI-generated vertical microseries, with mentors, AI generation credits and a final pitch to an industry judging panel.",
+      "source_date": null
+    },
+    {
+      "name": "UX + AI Design: Breakfast + Talk on AI Workflows",
+      "event_type": "meetup",
+      "start_date": "2026-12-05",
+      "location": "IKEA Restaurant, Burbank",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "design",
+        "workflows"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI Design LA"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ux-ai-design-breakfast-talk-on-ai-workflows-2026-12-05",
+      "evidence_quote": "A casual breakfast meetup in Burbank for designers, researchers and design engineers who use or want to try AI in their workflows, from beginners to people working with Cursor or Claude Code.",
+      "source_date": null
+    },
+    {
+      "name": "Sunday Sprint (8-hr Microdrama Intensive)",
+      "event_type": "hackathon",
+      "start_date": "2026-12-06",
+      "location": "AI on the Lot HQ, Culver City",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "video",
+        "creative"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI on the Lot"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/sunday-sprint-8-hr-microdrama-intensive-2026-12-06",
+      "evidence_quote": "A one-day creative sprint in Culver City where solo creators and teams produce a pilot episode of a vertical micro-series using AI video tools, with a fireside chat, a Morphic workshop and a closing screening.",
+      "source_date": null
+    },
+    {
+      "name": "Holiday Shopping MCP Hackathon (Hosted by Axioms.ai)",
+      "event_type": "hackathon",
+      "start_date": "2026-12-06",
+      "location": "Product.ai, West LA",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "hackathon",
+        "MCP"
+      ],
+      "expected_size": 25,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Product.ai",
+        "Axioms.ai"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/holiday-shopping-mcp-hackathon-hosted-by-axioms-ai-2026-12-06",
+      "evidence_quote": "A one-day in-person hackathon at Product.ai in West LA where builders create a holiday shopping agent, extension, MCP tool or web app on the SimplyCodes MCP.",
+      "source_date": null
+    },
+    {
+      "name": "Vibe Code LA Meetup",
+      "event_type": "meetup",
+      "start_date": "2026-12-07",
+      "location": "Total Wine & More Culver City",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "apps",
+        "agents"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Vibe Code LA"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/vibe-code-la-meetup-2026-12-07",
+      "evidence_quote": "The Vibe Code LA group's tenth gathering: a couple of hours of building AI-driven apps, agents, automations and tools, pairing up, trading tips and showing results.",
+      "source_date": null
+    },
+    {
+      "name": "Year-End AI Strategy Session: Plan Your 2027 with Practical AI",
+      "event_type": "conference",
+      "start_date": "2026-12-08",
+      "location": "Culver City Julian Dixon Library",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "business",
+        "strategy"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Tiffany V. Bradshaw",
+        "MixxedIn"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/year-end-ai-strategy-session-plan-your-2027-with-practical-ai-2026-12-08",
+      "evidence_quote": "A free, drop-in evening at the Culver City Julian Dixon Library for business owners and professionals to plan 2027 with practical AI strategies, live AI demos and local networking, hosted by MixxedIn, the AI Chamber of Commerce.",
+      "source_date": null
+    },
+    {
+      "name": "AI Cafe: Your AI Knows About the Security Holes in Your App",
+      "event_type": "meetup",
+      "start_date": "2026-12-10",
+      "location": "The KINN, Venice",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "security",
+        "coding"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-cafe-naughty-by-nature-is-your-vibe-coded-app-leaking-2026-12-10",
+      "evidence_quote": "A morning talk and live demo at The KINN in Venice on security risks in apps built with AI coding tools, from exposed keys and open databases to poisoned packages.",
+      "source_date": null
+    },
+    {
+      "name": "Magnific Originals: Hollywood Premiere",
+      "event_type": "meetup",
+      "start_date": "2026-12-10",
+      "location": "nya studios WEST",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "film",
+        "premiere"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Magnific"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/magnific-originals-hollywood-premiere-2026-12-10",
+      "evidence_quote": "Magnific premieres two short films made with its AI tools, followed by creator Q&A, a behind-the-scenes session and an industry panel on how AI sits alongside traditional filmmaking.",
+      "source_date": null
+    },
+    {
+      "name": "AI for Women Entrepreneurs: Talk, Q&A & Networking in Beverly Hills",
+      "event_type": "conference",
+      "start_date": "2026-12-03",
+      "location": "Industrious Beverly Hills",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "business",
+        "networking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Anna Nikita",
+        "INNIMI",
+        "SapientPro"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-for-women-entrepreneurs-talk-q-and-a-networking-beverly-hills-2026-12-03",
+      "evidence_quote": "An in-person evening in Beverly Hills on practical ways small-business owners and creators can use AI to save time and grow, with two speakers, audience Q&A and networking.",
+      "source_date": null
+    },
+    {
+      "name": "3rd Annual Artificial Intelligence in Medicine Symposium",
+      "event_type": "conference",
+      "start_date": "2026-12-11",
+      "location": "Harvey Morse Conference Center, Cedars-Sinai",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "medicine",
+        "research"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Cedars-Sinai AI in Medicine Research Center"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/3rd-annual-artificial-intelligence-in-medicine-symposium-2026-12-11",
+      "evidence_quote": "Two-day Cedars-Sinai symposium on clinical AI, themed From Prediction to Prescription.",
+      "source_date": null
+    },
+    {
+      "name": "AI, Art & Vibecoding - StrangeNew.World @ 310 Coffee",
+      "event_type": "meetup",
+      "start_date": "2026-12-11",
+      "location": "310 Coffee",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "art",
+        "coding"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "StrangeNew.World"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-art-and-vibecoding-strangenew-world-310-coffee-2026-12-11",
+      "evidence_quote": "A weekly in-person community meetup at 310 Coffee for artists, tinkerers and the AI-curious, with open conversation from 3 PM and a laptop-friendly Hack-a-salon afterward for vibe coding and works in progress.",
+      "source_date": null
+    },
+    {
+      "name": "The New Frontier: Scaling AI from Atoms to Avatars",
+      "event_type": "conference",
+      "start_date": "2026-12-11",
+      "location": "Designworks, A BMW Group Company, Santa Monica",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "business",
+        "networking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "GABA (German American Business Association)"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/the-new-frontier-scaling-ai-from-atoms-to-avatars-2026-12-11",
+      "evidence_quote": "An evening panel at BMW Designworks in Santa Monica where four CEOs discuss applying AI to design, mobility, extended reality, drug discovery and regenerative medicine, followed by networking and hands-on demos.",
+      "source_date": null
+    },
+    {
+      "name": "Curious Refuge & Machine Cinema Holiday Meetup - Los Angeles",
+      "event_type": "meetup",
+      "start_date": "2026-12-04",
+      "location": "All Season Brewing Company",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "networking",
+        "film"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Curious Refuge",
+        "Machine Cinema"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/curious-refuge-and-machine-cinema-holiday-meetup-los-angeles-2026-12-04",
+      "evidence_quote": "An in-person end-of-year social at All Season Brewing for AI creators, filmmakers, hobbyists and the curious.",
+      "source_date": null
+    },
+    {
+      "name": "DevFest Los Angeles 2026",
+      "event_type": "conference",
+      "start_date": "2026-12-12",
+      "location": "Braille Institute Los Angeles Center",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Google",
+        "developers"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "GDG Los Angeles",
+        "GDG Cloud San Fernando Valley"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/devfest-los-angeles-2026-2026-12-12",
+      "evidence_quote": "A full-day Google developer community conference in Los Angeles with keynotes, hands-on workshops and talks on building with AI, including Gemini, agents, AI Studio and Cloud TPU, plus networking and a job fair.",
+      "source_date": null
+    },
+    {
+      "name": "AI Literacy for Entrepreneurs",
+      "event_type": "conference",
+      "start_date": "2026-12-12",
+      "location": "PACE Business Development Center",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "business",
+        "workshop"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "PACE Business Development Center"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-literacy-for-entrepreneurs-2026-12-12",
+      "evidence_quote": "A hands-on, in-person workshop for business owners on putting AI to work, covering AI basics, protecting IP, cloud versus on-device options, and building agents for marketing, sales and research.",
+      "source_date": null
+    },
+    {
+      "name": "AI Filmmaking Innovators: Film, Music Video and Micro-Drama Showcase",
+      "event_type": "conference",
+      "start_date": "2026-12-12",
+      "location": "Los Angeles Performing Arts Conservatory",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "film",
+        "networking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI International Film Festivals"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/film-superintelligence-first-hollywood-show-2026-12-12",
+      "evidence_quote": "An in-person Hollywood showcase of twelve selected AI-made shorts, music videos and micro-dramas from the AI International Film Festivals team, with a red carpet, filmmaker Q&As, jury and audience awards, and an afterparty.",
+      "source_date": null
+    },
+    {
+      "name": "AI Founders Night | Wedbush Ventures x A2H2",
+      "event_type": "conference",
+      "start_date": "2026-12-16",
+      "location": "Manhattan Beach",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "founders",
+        "networking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Wedbush Ventures",
+        "A2H2",
+        "AI Agents Happy Hour"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-founders-night-wedbush-ventures-x-a2h2-2026-12-16",
+      "evidence_quote": "An evening for early-stage AI builders in Manhattan Beach: five founders pitch what they are building and get candid feedback from a Wedbush Ventures managing partner, followed by drinks and networking.",
+      "source_date": null
+    },
+    {
+      "name": "Claude Users Group Meetup (Unofficial)",
+      "event_type": "meetup",
+      "start_date": "2026-12-16",
+      "location": "FoundrSpace Coworking, Old Pasadena",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Claude",
+        "meetup"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Claude Users Group Los Angeles"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/claude-users-group-meetup-unofficial-2026-12-16",
+      "evidence_quote": "A casual in-person roundtable in Old Pasadena for people who use Claude products such as Cowork and Code to share how they use them day to day, with a few volunteer talks or demos.",
+      "source_date": null
+    },
+    {
+      "name": "Kwaai Holiday Party: with ThinkX",
+      "event_type": "conference",
+      "start_date": "2026-12-17",
+      "location": "San Fernando Valley",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "networking",
+        "holiday"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Kwaai",
+        "ThinkX"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/kwaai-holiday-party-with-thinkx-2026-12-17",
+      "evidence_quote": "Kwaai, a nonprofit open-source personal AI lab, throws its Rock the Machine holiday night in the San Fernando Valley with live music, a panel on independent labels and AI, and an optional online stream.",
+      "source_date": null
+    },
+    {
+      "name": "AI Workshop: Your First AI Employee",
+      "event_type": "conference",
+      "start_date": "2026-12-17",
+      "location": "The KINN, Venice",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "workshop",
+        "business"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN",
+        "AI Chicks"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-workshop-your-first-ai-employee-2026-12-17",
+      "evidence_quote": "A three-hour hands-on workshop in Venice where attendees pick a repetitive business task and build, test and tune an AI agent for it.",
+      "source_date": null
+    },
+    {
+      "name": "AI, Art & Vibecoding - StrangeNew.World @ 310 Coffee",
+      "event_type": "meetup",
+      "start_date": "2026-12-18",
+      "location": "310 Coffee",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "art",
+        "coding"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "StrangeNew.World"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-art-and-vibecoding-strangenew-world-310-coffee-2026-12-18",
+      "evidence_quote": "A weekly in-person community meetup at 310 Coffee for artists, tinkerers and the AI-curious, with open conversation from 3 PM and a laptop-friendly Hack-a-salon afterward for vibe coding and works in progress.",
+      "source_date": null
+    },
+    {
+      "name": "Glendale | Claude Workshop",
+      "event_type": "conference",
+      "start_date": "2026-12-19",
+      "location": "Glendale",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Claude",
+        "workshop"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Claude Community"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/glendale-claude-workshop-2026-12-19",
+      "evidence_quote": "A free, hands-on community workshop in Glendale on Claude Code and Claude Duet, held just before the holidays.",
+      "source_date": null
+    },
+    {
+      "name": "Los Angeles | Claude for Social Media",
+      "event_type": "conference",
+      "start_date": "2026-12-20",
+      "location": "The KINN, Venice",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "Claude",
+        "social media"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/los-angeles-claude-for-social-media-2026-12-20",
+      "evidence_quote": "A full-day, free Claude-focused creative summit at The KINN in Venice, with talks, hands-on workshops, live demos and networking on AI-assisted video, content production and agent workflows for creators.",
+      "source_date": null
+    },
+    {
+      "name": "AI, Art & Vibecoding - StrangeNew.World @ 310 Coffee",
+      "event_type": "meetup",
+      "start_date": "2026-12-25",
+      "location": "310 Coffee",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "art",
+        "coding"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "StrangeNew.World"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-art-and-vibecoding-strangenew-world-310-coffee-2026-12-25",
+      "evidence_quote": "A weekly in-person community meetup at 310 Coffee for artists, tinkerers and the AI-curious, with open conversation from 3 PM and a laptop-friendly Hack-a-salon afterward for vibe coding and works in progress.",
+      "source_date": null
+    },
+    {
+      "name": "AI, Art & Vibecoding - StrangeNew.World @ 310 Coffee",
+      "event_type": "meetup",
+      "start_date": "2027-01-01",
+      "location": "310 Coffee",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "art",
+        "coding"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "StrangeNew.World"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-art-and-vibecoding-strangenew-world-310-coffee-2027-01-01",
+      "evidence_quote": "A weekly in-person community meetup at 310 Coffee for artists, tinkerers and the AI-curious, with open conversation from 3 PM and a laptop-friendly Hack-a-salon afterward for vibe coding and works in progress.",
+      "source_date": null
+    },
+    {
+      "name": "AI Policy January Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-01-06",
+      "location": "Highland Park Brewery, Chinatown",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "policy",
+        "networking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI LA Community"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-policy-january-meetup-2027-01-06",
+      "evidence_quote": "Monthly AI LA gathering in Chinatown where people from AI, policy and technology swap ideas and look at emerging trends.",
+      "source_date": null
+    },
+    {
+      "name": "Global Microdrama Summit 2027",
+      "event_type": "conference",
+      "start_date": "2027-01-15",
+      "location": "Hilton Los Angeles/Universal City",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "film",
+        "summit"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Topview AI"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/global-microdrama-summit-2027-2027-01-15",
+      "evidence_quote": "A one-day Los Angeles summit presented by Topview AI for creators, filmmakers and studio executives on microdrama production, with sessions on AI filmmaking, prompting and brand building.",
+      "source_date": null
+    },
+    {
+      "name": "The Future of Cybersecurity & Operating Enterprise AI at Scale",
+      "event_type": "conference",
+      "start_date": "2027-01-19",
+      "location": "Veterans Memorial Building, Culver City",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "cybersecurity",
+        "enterprise"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "ISSA Los Angeles"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/the-future-of-cybersecurity-and-operating-enterprise-ai-at-scale-2027-01-19",
+      "evidence_quote": "An ISSA Los Angeles evening in Culver City with dinner and networking, a panel on keeping hospitals safe when AI tools fail, and a technical talk on whether an AI agent can still act after a user revokes it.",
+      "source_date": null
+    },
+    {
+      "name": "AI International Advertising Festival Premiere (Hollywood)",
+      "event_type": "meetup",
+      "start_date": "2027-01-23",
+      "location": "Hollywood",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "advertising",
+        "film"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI International Film Festivals"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-international-advertising-festival-premiere-hollywood-2027-01-23",
+      "evidence_quote": "Hollywood screening premiere of the AI International Advertising Festival, a showcase of AI-made commercials, trailers and campaigns with filmmakers attending in person or by video, from the AI International festival series.",
+      "source_date": null
+    },
+    {
+      "name": "Los Angeles Physical AI Workshop and Meetup",
+      "event_type": "conference",
+      "start_date": "2027-01-27",
+      "location": "BLANKSPACES Venice",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "robotics",
+        "workshop"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI LA Community",
+        "Voxel51"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/los-angeles-physical-ai-workshop-and-meetup-2027-01-27",
+      "evidence_quote": "AI LA and Voxel51 host an evening in Venice with a hands-on workshop on building physical AI applications: exploring robotics data, curating frames, auto-labeling and fine-tuning a YOLO11n detector, plus lightning talks from local AI practitioners.",
+      "source_date": null
+    },
+    {
+      "name": "The Future of AI Infrastructure",
+      "event_type": "meetup",
+      "start_date": "2027-01-27",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "infrastructure",
+        "networking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Crazy Startup Guy",
+        "Venture Week"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/the-future-of-ai-infrastructure-2027-01-27",
+      "evidence_quote": "A casual Los Angeles discussion on where AI infrastructure is headed, moderated by Anthony Erondu of Stanton House, hosted by Crazy Startup Guy and Venture Week.",
+      "source_date": null
+    },
+    {
+      "name": "Algebraic Geometry: A Window to Machine Learning",
+      "event_type": "conference",
+      "start_date": "2027-02-01",
+      "location": "UCLA",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "mathematics",
+        "research"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Institute for Pure and Applied Mathematics"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/algebraic-geometry-a-window-to-machine-learning-2027-02-01",
+      "evidence_quote": "A five-day IPAM workshop at UCLA bringing algebraic geometers and machine learning researchers together to study deep learning phenomena such as grokking, neural collapse, low-rank adaptation and verification through algebraic structure.",
+      "source_date": null
+    },
+    {
+      "name": "LA AWS Quick User Group - Santa Monica",
+      "event_type": "conference",
+      "start_date": "2027-02-02",
+      "location": "Amazon LAX78, Santa Monica",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "AWS",
+        "workshop"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "LA AWS Quick User Group"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/la-aws-quick-user-group-santa-monica-2027-02-02",
+      "evidence_quote": "In-person user group for people using AWS Quick, Amazon's agentic AI tool for business intelligence, research and automation.",
+      "source_date": null
+    },
+    {
+      "name": "The CIO Room Los Angeles",
+      "event_type": "conference",
+      "start_date": "2027-02-05",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "leadership",
+        "enterprise"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The CIO Room",
+        "AIM Media House"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/the-cio-room-los-angeles-2027-02-05",
+      "evidence_quote": "A half-day enterprise AI leadership room in Los Angeles for CIOs and chief data and AI officers, with panels on which AI pilots to cancel, who owns the customer when AI makes the content, and how to put creative teams in charge of AI adoption.",
+      "source_date": null
+    },
+    {
+      "name": "AI + Sync Symposium at LA Sync Summit",
+      "event_type": "conference",
+      "start_date": "2027-02-10",
+      "location": "The Recording Club, Santa Monica",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "music",
+        "media"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Sync Summit"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/ai-sync-symposium-la-sync-summit-2027-02-10",
+      "evidence_quote": "Day three of the three-day LA Sync Summit in Santa Monica focuses on AI in music for media: generative AI licensing, provenance, Hollywood production workflows and a hands-on session on building AI workflows with human checkpoints.",
+      "source_date": null
+    },
+    {
+      "name": "2027 Annual Privacy + AI Summit",
+      "event_type": "conference",
+      "start_date": "2027-02-18",
+      "location": "UCLA Luskin Conference Center",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "privacy",
+        "law"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "California Lawyers Association"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/annual-privacy-ai-summit-2027-02-18",
+      "evidence_quote": "A two-day California Lawyers Association conference at UCLA on privacy law and AI, covering AI governance, state rules on automated decision-making, security risks of autonomous AI agents, health data and recent litigation.",
+      "source_date": null
+    },
+    {
+      "name": "Emerging Algorithms and Mathematical Paradigms for Reliable Next-Generation AI",
+      "event_type": "conference",
+      "start_date": "2027-02-22",
+      "location": "UCLA",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "mathematics",
+        "research"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Institute for Pure and Applied Mathematics"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/emerging-algorithms-and-mathematical-paradigms-for-reliable-next-generation-ai-2027-02-22",
+      "evidence_quote": "A week-long IPAM workshop at UCLA on the mathematical foundations of reliable, next-generation AI systems, bringing together researchers working on new algorithms and theory.",
+      "source_date": null
+    },
+    {
+      "name": "StackConnect World Tour: Elevating QE with Agentic AI (Los Angeles)",
+      "event_type": "conference",
+      "start_date": "2027-02-24",
+      "location": "SLS Hotel, a Luxury Collection Hotel, Beverly Hills",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "testing",
+        "QE"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "BrowserStack"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/stackconnect-world-tour-elevating-qe-with-agentic-ai-los-angeles-2027-02-24",
+      "evidence_quote": "A half-day BrowserStack event in Beverly Hills on using agentic AI in software quality engineering, with a keynote on practical AI in testing, a live demo of connected AI agents, and an enterprise case study.",
+      "source_date": null
+    },
+    {
+      "name": "USC Law and AI Summit: The AI Frontier, Law, Industry & What's Next",
+      "event_type": "conference",
+      "start_date": "2027-02-26",
+      "location": "Town & Gown, USC",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "law",
+        "industry"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "USC Gould School of Law"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/usc-law-and-ai-summit-the-ai-frontier-2027-02-26",
+      "evidence_quote": "The first USC Law and AI Summit is a one-day, in-person conference on how AI is changing law and industries such as energy, entertainment, sports, infrastructure and transportation.",
+      "source_date": null
+    }
+  ]
+}

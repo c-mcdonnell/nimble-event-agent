@@ -1,0 +1,35 @@
+{
+  "url": "https://aisummitna.com/call-for-speakers/",
+  "events": [
+    {
+      "name": "Agent & Copilot Summit",
+      "event_type": "conference",
+      "start_date": null,
+      "location": "San Diego",
+      "still_happening": true,
+      "topic_tags": [
+        "Building Agents",
+        "M365 Copilot",
+        "Agentic Orchestration & Workflows",
+        "Copilot Cowork",
+        "Access Control & Governance",
+        "Work IQ",
+        "Leveraging AI in Dynamics 365",
+        "Fabric",
+        "Redefining Sales/Service with AI"
+      ],
+      "expected_size": null,
+      "cfp_open": false,
+      "cfp_deadline": "2026-12-04",
+      "sponsorship_available": true,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Dynamic Communities",
+        "Cloud Wars"
+      ],
+      "source_url": "https://aisummitna.com/call-for-speakers/",
+      "evidence_quote": "Call for Speakers is open for submissions until 12/04/26 at midnight EST.",
+      "source_date": "2026-12-04"
+    }
+  ]
+}

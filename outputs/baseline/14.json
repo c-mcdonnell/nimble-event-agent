@@ -1,0 +1,51 @@
+{
+  "event_name": "UCalgary & WeCloudData: Course Information Session",
+  "url": "https://www.meetup.com/los-angeles-data-and-ai/events/316759105/?eventOrigin=group_events_list",
+  "snippet": "UCalgary & WeCloudData: Course Information Session - Meetup\nTopic: UCalgary & WeCloudData: Applied Data Science and Big Data Programs & Courses Information Session Description: Data science is a rapidly growing discipline and the market demand for data scientists is predicted to increase over the next ten years. While this is great news for aspiring data scientists, the field is experiencing rapid change.",
+  "snippet_event": {
+    "name": "UCalgary & WeCloudData: Course Information Session",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "Los Angeles",
+    "still_happening": true,
+    "topic_tags": [
+      "Data Science",
+      "Big Data"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "UCalgary",
+      "WeCloudData"
+    ],
+    "source_url": "https://www.meetup.com/los-angeles-data-and-ai/events/316759105/?eventOrigin=group_events_list",
+    "evidence_quote": "Data science is a rapidly growing discipline and the market demand for data scientists is predicted to increase over the next ten years.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "UCalgary & WeCloudData: Course Information Session",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "Online event",
+    "still_happening": true,
+    "topic_tags": [
+      "Data Science",
+      "Big Data",
+      "AI"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "Manning Publications"
+    ],
+    "source_url": "https://www.meetup.com/los-angeles-data-and-ai/events/316759105/?eventOrigin=group_events_list",
+    "evidence_quote": "This event has passed",
+    "source_date": null
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "url": "https://dev.events/meetups/NA/US/CA/Los_Angeles/ai",
+  "events": [
+    {
+      "name": "Los Angeles Physical AI Workshop and Meetup",
+      "event_type": "meetup",
+      "start_date": "2027-01-27",
+      "location": "Los Angeles, California, United States",
+      "still_happening": true,
+      "topic_tags": [
+        "Artificial Intelligence (AI)"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://dev.events/conferences/los-angeles-physical-ai-workshop-and-meetup-w7j07rk",
+      "evidence_quote": "Jan 27 27",
+      "source_date": null
+    }
+  ]
+}

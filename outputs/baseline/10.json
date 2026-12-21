@@ -1,0 +1,47 @@
+{
+  "event_name": "Orange County | Claude Community x Tavily Build Day",
+  "url": "https://luma.com/claude-oc-tavily",
+  "snippet": "Orange County, California - Wikipedia\nOrange County, officially the County of Orange and often initialized O.C., is located in the Greater Los Angeles area in Southern California, United States.",
+  "snippet_event": {
+    "name": "Claude OC Tavily",
+    "event_type": "meetup",
+    "start_date": null,
+    "location": "Orange County, California",
+    "still_happening": true,
+    "topic_tags": [],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [],
+    "source_url": "https://luma.com/claude-oc-tavily",
+    "evidence_quote": "Orange County, officially the County of Orange and often initialized O.C., is located in the Greater Los Angeles area in Southern California, United States.",
+    "source_date": null
+  },
+  "page_event": {
+    "name": "Orange County | Claude Community x Tavily Build Day",
+    "event_type": "hackathon",
+    "start_date": "2026-12-12",
+    "location": "Irvine, CA",
+    "still_happening": true,
+    "topic_tags": [
+      "AI",
+      "Claude",
+      "Tavily",
+      "Build Day"
+    ],
+    "expected_size": null,
+    "cfp_open": null,
+    "cfp_deadline": null,
+    "sponsorship_available": null,
+    "seeking_callout": null,
+    "current_sponsors": [
+      "Anthropic",
+      "Tavily"
+    ],
+    "source_url": "https://luma.com/claude-oc-tavily",
+    "evidence_quote": "On Saturday, December 12, Claude Community ambassadors in cities across the US are running a Build Day at the same time, co-hosted with Tavily.",
+    "source_date": null
+  }
+}

@@ -1,0 +1,627 @@
+{
+  "url": "https://la.aitinkerers.org/",
+  "events": [
+    {
+      "name": "AI Tinkerers LA \u2014 Tinkerers Holiday Party Edition (Still Demos!)",
+      "event_type": "meetup",
+      "start_date": "2026-11-20",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "technical AI demos",
+        "networking",
+        "social impact"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Timepoint AI",
+        "Oxen.ai",
+        "The Kinn"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-tinkerers-holiday-party-edition-still-demos",
+      "evidence_quote": "AI Tinkerers LA held a holiday party featuring technical AI demos, networking, and a focus on social impact, supported by Timepoint AI, Oxen.ai, and The Kinn.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA \u2014 GTM Engineering Track Launch: Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-10-08",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "GTM Engineering",
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Stubbs Alderton & Markiles",
+        "Traxly"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-gtm-engineering-track-launch-builder-meetup-live-demos",
+      "evidence_quote": "Sponsors Stubbs Alderton & Markiles and Traxly supported the event.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA \u2014 Oct 1: Dropbox Joins Us for Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-10-01",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "generative AI",
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Dropbox"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-oct-1-builder-meetup-live-demos-sponsored-by-dropbox",
+      "evidence_quote": "AI Tinkerers LA hosted a builder meetup featuring Dropbox, showcasing real generative AI projects and technical insights from active engineers, founders, and researchers.",
+      "source_date": null
+    },
+    {
+      "name": "Agents, Everywhere: Bots, Channels, & More \u2014 Global Hackathon",
+      "event_type": "hackathon",
+      "start_date": "2026-09-12",
+      "location": "Global",
+      "still_happening": true,
+      "topic_tags": [
+        "hackathon",
+        "integrated agents"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "OpenAI",
+        "Google Cloud Run"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/agents-everywhere-bots-channels-more-global-hackathon",
+      "evidence_quote": "AI Tinkerers hosted a global hackathon focused on building integrated agents, supported by sponsors like OpenAI and Google Cloud Run.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA \u2014 August 6: Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-08-06",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "generative AI",
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-august-6-builder-meetup-live-demos",
+      "evidence_quote": "AI Tinkerers LA hosted a builder meetup for engineers and founders to share generative AI code and lessons.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA - June: Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-06-18",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-june-builder-meetup-live-demos",
+      "evidence_quote": "AI Tinkerers LA hosted a builder meetup with live demonstrations.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA: May - Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-05-19",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI innovation",
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-may-builder-meetup-live-demos",
+      "evidence_quote": "AI Tinkerers LA hosted a builder meetup and live demos.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA: March Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-03-19",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "code-first",
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The Kinn",
+        "Oxen.ai",
+        "Zed"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-march-builder-meetup-live-demos",
+      "evidence_quote": "AI Tinkerers LA hosted a code-first meetup for builders to share technical deep-dives and real builds, with sponsor support from The Kinn, Oxen.ai, and Zed.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA: February Builder Meetup & Live Demos",
+      "event_type": "meetup",
+      "start_date": "2026-02-23",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "generative AI",
+        "builder meetup",
+        "live demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Kinn",
+        "Oxen.ai"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-february-builder-meetup-live-demos",
+      "evidence_quote": "AI Tinkerers LA hosted a builder-only meetup for generative AI deep dives, featuring live demos and technical lessons, sponsored by Kinn and Oxen.ai.",
+      "source_date": null
+    },
+    {
+      "name": "January 29th - LA AI Tinkerers Meetup & Demos (w/ Special Guest Alibaba WAN)",
+      "event_type": "meetup",
+      "start_date": "2026-01-29",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "live AI demos",
+        "technical deep dives",
+        "video generation models"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://la.aitinkerers.org/p/january-29th-la-ai-tinkerers-meetup-demos-w-special-guest-alibaba-wan",
+      "evidence_quote": "The LA AI Tinkerers hosted a meetup featuring live AI demos, technical deep dives, and a special guest presentation on video generation models, supported by sponsors.",
+      "source_date": null
+    },
+    {
+      "name": "AI Agentsgiving Los Angeles \u2014 November 20th, 2025",
+      "event_type": "meetup",
+      "start_date": "2025-11-20",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "agentic workflows",
+        "implementation demos",
+        "technical Q&A"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Oxen.ai"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-agentsgiving-los-angeles-november-20th-2025",
+      "evidence_quote": "Builders gathered for a hands-on dinner focused on shipping agentic workflows, featuring five-minute implementation demos and technical Q&A, supported by Oxen.ai.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA \u2013 October 2025: Ghosts in the Machine w/ Oxen.ai",
+      "event_type": "meetup",
+      "start_date": "2025-10-20",
+      "location": "Venice, Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "generative AI",
+        "hands-on demos",
+        "technical Q&A"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Oxen.ai"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-november-2025-ghosts-in-the-machine-w-oxen-ai",
+      "evidence_quote": "Builders gathered for hands-on demos focusing on working code and generative AI workflows. The in-person meetup featured technical Q&A and failure post-mortems, sponsored by Oxen.ai.",
+      "source_date": null
+    },
+    {
+      "name": "Aug 16 - AI Tinkerers LA: Beauty, Bytes, and Venice Beach Vibes \ud83c\udf0a\u2728\ud83e\udd16",
+      "event_type": "meetup",
+      "start_date": null,
+      "location": "Venice Beach",
+      "still_happening": true,
+      "topic_tags": [
+        "AI experiments",
+        "aesthetics",
+        "algorithms"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Oxen.ai",
+        "All One Thing"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/aug-16-ai-tinkerers-la-beauty-bytes-and-venice-beach-vibes",
+      "evidence_quote": "Builders will share hands-on AI experiments in aesthetics and algorithms, trading code and practical feedback, supported by sponsors Oxen.ai and All One Thing.",
+      "source_date": null
+    },
+    {
+      "name": "June 9th - LA AI Tinkerers Meetup & Demos",
+      "event_type": "meetup",
+      "start_date": "2025-06-09",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational model projects",
+        "meetup",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN",
+        "Oxen.ai",
+        "Mirascope",
+        "Ari Kanevsky",
+        "All One Thing"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/june-9th-la-ai-tinkerers-meetup-demos",
+      "evidence_quote": "Sponsors The KINN, Oxen.ai, Mirascope, Ari Kanevsky, and All One Thing supported the event.",
+      "source_date": null
+    },
+    {
+      "name": "LA Tinkerers Hackathon",
+      "event_type": "hackathon",
+      "start_date": "2025-05-03",
+      "location": "BlankSpaces Venice",
+      "still_happening": true,
+      "topic_tags": [
+        "hackathon",
+        "AI"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://la.aitinkerers.org/p/tinkerers-hackathon",
+      "evidence_quote": "AI Tinkerers hosted a hackathon for AI practitioners to develop and showcase projects.",
+      "source_date": null
+    },
+    {
+      "name": "April 1, 2025 Tinkerers LA in Venice 6pm",
+      "event_type": "meetup",
+      "start_date": "2025-04-01",
+      "location": "Venice",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational models",
+        "demos",
+        "lightning talks"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Oxen.ai",
+        "Mirascope",
+        "All One Thing"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/april-1-2025-tinkerers-la-in-venice-6pm",
+      "evidence_quote": "AI Tinkerers LA hosted a meetup for practitioners building with foundational models. The event featured demos and lightning talks, acknowledging sponsors Oxen.ai, Mirascope, and All One Thing.",
+      "source_date": null
+    },
+    {
+      "name": "Feb 24 - LA AI Tinkerers Meetup & Demo",
+      "event_type": "meetup",
+      "start_date": "2025-02-24",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "wildfire prediction",
+        "automation",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Oxen.ai",
+        "Mirascope"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/feb-24-la-ai-tinkerers-meetup-demos-friday-night-special",
+      "evidence_quote": "AI practitioners gathered to showcase projects, particularly in wildfire prediction and automation, thanks to sponsors Oxen.ai and Mirascope.",
+      "source_date": null
+    },
+    {
+      "name": "Aug 28th - LA AI Tinkerers Meetup & Demos",
+      "event_type": "meetup",
+      "start_date": "2024-08-28",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational model projects",
+        "meetup",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/aug-28th-la-ai-tinkerers-meetup-demos",
+      "evidence_quote": "The KINN sponsored and hosted the in-person event.",
+      "source_date": null
+    },
+    {
+      "name": "June 25th - LA AI Tinkerers Meetup & Demos",
+      "event_type": "meetup",
+      "start_date": "2024-06-25",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational models",
+        "meetup",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/june-25th-la-ai-tinkerers-meetup-demos",
+      "evidence_quote": "Practitioners showcased work-in-progress projects, with The KINN sponsoring the event.",
+      "source_date": null
+    },
+    {
+      "name": "May 21st - LA AI Tinkerers Meetup & Demos",
+      "event_type": "meetup",
+      "start_date": "2024-05-21",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational model projects",
+        "meetup",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/may-21st-la-ai-tinkerers-meetup-demos",
+      "evidence_quote": "The AI Tinkerers meetup brought together technical practitioners to share and collaborate on foundational model projects, with sponsor support from The KINN.",
+      "source_date": null
+    },
+    {
+      "name": "March 19th - LA AI Tinkerers Meetup & Demos",
+      "event_type": "meetup",
+      "start_date": "2024-03-19",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational model projects",
+        "meetup",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/march-19th-la-ai-tinkerers-meetup-demos",
+      "evidence_quote": "The KINN sponsored the event, offering a collaborative space for experimentation.",
+      "source_date": null
+    },
+    {
+      "name": "Feb 8th - AI Tinkerers Meetup",
+      "event_type": "meetup",
+      "start_date": "2024-02-08",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "LLMs",
+        "generative AI",
+        "technical demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/feb-8th-ai-tinkerers-meetup",
+      "evidence_quote": "The KINN sponsored the in-person gathering.",
+      "source_date": null
+    },
+    {
+      "name": "Jan 10 - AI Tinkerers Meetup - FOR BUILDERS",
+      "event_type": "meetup",
+      "start_date": "2024-01-10",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "machine learning",
+        "large language model",
+        "builder-focused"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/jan-10-ai-tinkeres-meetup-for-builders",
+      "evidence_quote": "The KINN hosted the builder-focused event.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA meetup - Dec 6",
+      "event_type": "meetup",
+      "start_date": "2023-12-06",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundational models",
+        "large language models",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-meetup-dec-6",
+      "evidence_quote": "The KINN hosted the in-person gathering.",
+      "source_date": null
+    },
+    {
+      "name": "Nov 8 - LA Tinkerers",
+      "event_type": "meetup",
+      "start_date": "2023-11-08",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "large language models",
+        "generative AI",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/nov-8-la-tinkerers",
+      "evidence_quote": "The in-person meetup gathered builders using large language models and generative AI for peer feedback, demos, and lightning talks, supported by The KINN.",
+      "source_date": null
+    },
+    {
+      "name": "AI Tinkerers LA Part 2: UPDATED Sept 28 6pm",
+      "event_type": "meetup",
+      "start_date": "2023-09-28",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "foundation models",
+        "LLM-enabled apps",
+        "demos"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [],
+      "source_url": "https://la.aitinkerers.org/p/ai-tinkerers-la-part-2-updated-sept-28-6pm",
+      "evidence_quote": "The practitioner-first meetup focused on foundation models and LLM-enabled apps featured demos, experimentation, and peer collaboration among engineers and founders.",
+      "source_date": null
+    },
+    {
+      "name": "Innaugural AI Tinkerers LA - Aug 17",
+      "event_type": "meetup",
+      "start_date": "2023-08-17",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "LLM-enabled apps",
+        "demos",
+        "hands-on"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "The KINN"
+      ],
+      "source_url": "https://la.aitinkerers.org/p/innaugural-ai-tinkerers-la-aug-17",
+      "evidence_quote": "Technical professionals gathered for a hands-on meetup to share lessons and demos on shipping LLM-enabled apps, supported by The KINN.",
+      "source_date": null
+    }
+  ]
+}

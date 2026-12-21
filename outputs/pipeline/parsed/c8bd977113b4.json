@@ -1,0 +1,73 @@
+{
+  "url": "https://aievents.now/los-angeles/hackathons",
+  "events": [
+    {
+      "name": "Reimagine Hollywood: AI Microseries Hackathon",
+      "event_type": "hackathon",
+      "start_date": "2026-12-05",
+      "location": "Los Angeles",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "filmmaking"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "vfilm",
+        "Cinevision"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/reimagine-hollywood-ai-microseries-hackathon-2026-12-05",
+      "evidence_quote": "A one-day in-person AI filmmaking hackathon in Los Angeles where teams turn selected films from Cinevision's catalog into AI-generated vertical microseries, with mentors, AI generation credits and a final pitch to an industry judging panel.",
+      "source_date": null
+    },
+    {
+      "name": "Sunday Sprint (8-hr Microdrama Intensive)",
+      "event_type": "hackathon",
+      "start_date": "2026-12-06",
+      "location": "Culver City",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "creative"
+      ],
+      "expected_size": null,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "AI on the Lot"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/sunday-sprint-8-hr-microdrama-intensive-2026-12-06",
+      "evidence_quote": "A one-day creative sprint in Culver City where solo creators and teams produce a pilot episode of a vertical micro-series using AI video tools, with a fireside chat, a Morphic workshop and a closing screening.",
+      "source_date": null
+    },
+    {
+      "name": "Holiday Shopping MCP Hackathon (Hosted by Axioms.ai)",
+      "event_type": "hackathon",
+      "start_date": "2026-12-06",
+      "location": "West LA",
+      "still_happening": true,
+      "topic_tags": [
+        "AI",
+        "shopping agent",
+        "MCP"
+      ],
+      "expected_size": 25,
+      "cfp_open": null,
+      "cfp_deadline": null,
+      "sponsorship_available": null,
+      "seeking_callout": null,
+      "current_sponsors": [
+        "Product.ai"
+      ],
+      "source_url": "https://aievents.now/los-angeles/events/holiday-shopping-mcp-hackathon-hosted-by-axioms-ai-2026-12-06",
+      "evidence_quote": "A one-day in-person hackathon at Product.ai in West LA where builders create a holiday shopping agent, extension, MCP tool or web app on the SimplyCodes MCP.",
+      "source_date": null
+    }
+  ]
+}
