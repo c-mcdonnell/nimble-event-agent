@@ -5,7 +5,7 @@ Finds AI developer events in Greater Los Angeles from the live web and sorts the
 ## Architecture
 
 ```
-Discover ──▶ Extract ──▶ Parse ──▶ Score
+Discover ──▶ Extract ──▶ Parse ──▶ Score ──▶ Verify (optional)
 ```
 
 | Stage | What it does | File |
@@ -14,6 +14,7 @@ Discover ──▶ Extract ──▶ Parse ──▶ Score
 | **Extract** | **Nimble Extract** fetches each page fully rendered, so dates, CFP text and sponsor lists that snippets leave out are there to read | `agent/extract.py` |
 | **Parse** | The LLM fills a Pydantic `Event` schema with facts **from the page only**, leaving a field null when the page doesn't state it, plus a word-for-word evidence quote. It makes no judgments: it's told not to decide whether dates have passed. One page can produce many events | `agent/parse.py`, `agent/schema.py` |
 | **Score** | **Code** decides: in scope (Greater LA, not online), actionable, outreach lead, and a 0–4 score | `agent/score.py` |
+| **Verify** | Optional (`--verify`). For each final event, **Nimble Extract** refetches its page live and the LLM decides: confirmed, changed (canceled, postponed or new date) or need more. On "need more" the LLM writes its own search query; **Nimble Search** finds a page, Extract reads it, and the model decides again. Capped at 2 extra searches per event (`MAX_RETRIES`) | `agent/verify.py` |
 
 **The LLM extracts facts; code makes the judgments.** That keeps date math reliable and makes every decision testable (23 unit tests) and explainable. The model can't "interpret" the rules.
 
@@ -48,8 +49,10 @@ python scripts/hello_llm.py
 python scripts/run_pipeline.py                       # full run, Los Angeles + AI (about 30 min on Gemini's free tier)
 python scripts/run_pipeline.py "Los Angeles" "AI agents"   # city + topic (domain and scope lists are LA-tuned; adjust for chosen city)
 python scripts/run_pipeline.py --cached              # instant offline replay: no Nimble or LLM calls
+python scripts/run_pipeline.py --cached --verify     # replay, then re-check the final events live (Nimble + LLM calls, about 1–3 min)
 python scripts/test_score.py                         # 23 tests for the scoring rules
 ```
+Cached pages, parsed events and baseline outputs are committed, so --cached and score_baseline.py reproduce these results on a fresh clone.
 
 The pipeline prints both tiers, counts the rest by reason, and saves everything to `outputs/pipeline/results.json`.
 
@@ -104,10 +107,13 @@ Most of the "out of scope" events come from aggregator listings that cover many 
 - **Scope and source lists are tuned to LA + AI** for V1.
 - **Listing pages often lack CFP details**, so events found only on a listing tend to land in "no opening" or outreach leads.
 - `app.py` (Streamlit) and `agent/cache.py` (SQLite) are placeholders. Caching is currently the JSON files above.
+- **Verify's evidence quote isn't checked against the page.** The prompt requires a word-for-word quote, but code doesn't confirm it appears in the page text.
+- **Verify can accept an aggregator listing as confirmation**, and it takes only the top search result, so a weak query can land on a listing or a page it already read.
+- **Only 503 errors are retried.** Any other API error stops the run.
 
 **Next steps**
 
-- **Verify.** `agent/verify.py` is a stub. The plan is an agentic follow-up on event pages: when a page lacks a CFP date or sponsor info, search and extract again (bounded retries) to fill the gap.
+- **Harden Verify**: check the evidence quote is on the page, skip URLs already read, reject aggregator domains as confirmation, and expire cached pages after N days so the main run doesn't rely on stale data.
 - **Audience-fit rule** in `score.py`, so off-target events like the law summit drop out of the top tier.
 - **Learn low-value sources automatically**, instead of hand-maintaining the blocked and low-priority domain lists, based on which sources keep producing out-of-scope or past events.
 
