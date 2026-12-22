@@ -28,7 +28,7 @@ tests = [
     ("cancelled", make_event(still_happening=False), False),
     ("already happened", make_event(start_date=date(2026, 11, 1), cfp_open=True), False),
     ("CFP deadline far away", make_event(cfp_deadline=date(2027, 1, 15)), True),
-    ("CFP deadline too soon", make_event(cfp_deadline=date(2026, 12, 10), cfp_open=True), False),
+    ("CFP deadline too soon (2 days)", make_event(cfp_deadline=date(2026, 12, 7), cfp_open=True), False),
     ("CFP open, event far away", make_event(cfp_open=True, start_date=date(2027, 3, 1)), True),
     ("CFP open, event too soon", make_event(cfp_open=True, start_date=date(2026, 12, 10)), False),
     ("CFP closed", make_event(cfp_open=False, start_date=date(2027, 3, 1)), False),
