@@ -40,6 +40,8 @@ Fill in `.env`:
 | `GOOGLE_API_KEY` | Gemini (default LLM) |
 | `ANTHROPIC_API_KEY` | Optional: only if you set `LLM_PROVIDER=claude` |
 
+Just want to replay the results? `--cached`, `test_score.py` and `score_baseline.py` make no API calls, but the Nimble and model tools load at startup, so a `.env` file must exist. The copied `.env.example`, placeholders and all, is enough.
+
 Check the keys work:
 
 ```bash
@@ -110,10 +112,9 @@ Most of the "out of scope" events come from aggregator listings that cover many 
 - **Event type is sometimes mislabeled** by the model. This matters because only meetups and hackathons can become outreach leads.
 - **Scope and source lists are tuned to LA + AI** for V1.
 - **Listing pages often lack CFP details**, so events found only on a listing tend to land in "no opening" or outreach leads.
-- `app.py` (Streamlit) and `agent/cache.py` (SQLite) are placeholders. Caching is currently the JSON files above.
 - **Verify's evidence quote isn't checked against the page.** The prompt requires a word-for-word quote, but code doesn't confirm it appears in the page text.
 - **Verify can accept an aggregator listing as confirmation**, and it takes only the top search result, so a weak query can land on a listing or a page it already read.
-- **Only 503 errors are retried.** Any other API error stops the run.
+- **Only 503 errors are retried.** Any other API error marks that page (or that Verify check) as failed, and the run continues with the rest.
 
 **Next steps**
 

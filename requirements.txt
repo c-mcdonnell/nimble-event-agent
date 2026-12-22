@@ -3,5 +3,4 @@ langchain-nimble          # Nimble Search + Extract tools for LangChain
 langchain-google-genai    # Gemini (build and test)
 langchain-anthropic       # Claude (optional swap)
 pydantic                  # schemas + validation between stages
-streamlit                 # demo UI
 python-dotenv             # loads keys from .env
