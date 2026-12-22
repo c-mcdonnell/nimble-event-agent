@@ -1,6 +1,10 @@
 # LA DevRel Event Intelligence Agent
 
-Finds AI developer events in Greater Los Angeles from the live web and sorts them for a DevRel team. **Confirmed openings** have an explicit CFP, sponsorship offer or "looking for speakers" callout, with time left to act: at least 3 days before a listed CFP deadline, otherwise at least 14 days before the event. **Outreach leads** are upcoming meetups and hackathons, at least 14 days out, with no explicit call: worth contacting the organizer. It uses [Nimble](https://nimbleway.com) to search and read the event pages, an LLM to pull facts from them, and plain Python rules to decide what's actionable.
+Finds AI developer events in the greater Los Angeles area from the live web and sorts them for a DevRel team. 
+
+**Confirmed openings** have an explicit CFP, sponsorship offer or "looking for speakers" callout, with time left to act: at least 3 days before a listed CFP deadline, otherwise at least 14 days before the event. 
+
+**Outreach leads** are upcoming meetups and hackathons, at least 14 days out, with no explicit call: worth contacting the organizer. It uses [Nimble](https://nimbleway.com) to search and read the event pages, an LLM to pull facts from them, and plain Python rules to decide what's actionable.
 
 ## Architecture
 
