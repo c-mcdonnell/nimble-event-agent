@@ -31,7 +31,7 @@
     "status": "confirmed",
     "still_happening": true,
     "start_date": "2027-01-23",
-    "note": "The event page confirms the date of the AI International Advertising Festival Premiere as January 23, 2027.",
+    "note": "The page confirms the event date as January 23, 2027, though it notes that the specific venue and ticket details are not yet finalized.",
     "evidence_quote": "The AI International festival series, which now runs monthly shows in Hollywood, lists the premiere of its AI International Advertising Festival for Saturday, January 23, 2027, at 2:00 PM.",
     "search_query": null
   },
@@ -40,12 +40,12 @@
     "steps": [
       "refetched https://dev.events/conferences/los-angeles-physical-ai-workshop-and-meetup-w7j07rk",
       "searched: Los Angeles Physical AI Workshop and Meetup January 27 2027",
-      "read https://voxel51.com/events/los-angeles-physical-ai-workshop-and-meetup-january-27-2027"
+      "read https://www.meetup.com/los-angeles-computer-vision-meetup/events/317878097/"
     ],
     "status": "confirmed",
     "still_happening": true,
     "start_date": "2027-01-27",
-    "note": "The event page confirms the Los Angeles Physical AI Workshop and Meetup is scheduled for January 27, 2027, at Blankspaces Venice.",
+    "note": "The page confirms the event details, including the date of January 27, 2027, and the location in Venice, Los Angeles.",
     "evidence_quote": "Join us at Blankspaces Venice in Los Angeles on January 27th for the Los Angeles Physical AI Workshop and Meetup, co-hosted by AI LA and Voxel51.",
     "search_query": null
   },
@@ -54,11 +54,11 @@
     "steps": [
       "refetched https://aievents.now/los-angeles/events/the-future-of-ai-infrastructure-2027-01-27"
     ],
-    "status": "confirmed",
+    "status": "changed",
     "still_happening": true,
-    "start_date": "2027-01-27",
-    "note": "The page confirms the event details for The Future of AI Infrastructure on January 27, 2027, in Los Angeles.",
-    "evidence_quote": "Wednesday, January 27, 2027",
+    "start_date": "2027-06-15",
+    "note": "The event date has been rescheduled from January 27, 2027, to June 15, 2027.",
+    "evidence_quote": "The date has moved to June 15, 2027.",
     "search_query": null
   },
   {
@@ -69,7 +69,7 @@
     "status": "confirmed",
     "still_happening": true,
     "start_date": "2027-02-12",
-    "note": "The event website confirms that IrvineHacks 2027 will take place from February 12th to 14th.",
+    "note": "The event website confirms that IrvineHacks 2027 will take place from February 12th to 14th, 2027.",
     "evidence_quote": "This year, IrvineHacks will take place the weekend of February 12th to 14th.",
     "search_query": null
   }
